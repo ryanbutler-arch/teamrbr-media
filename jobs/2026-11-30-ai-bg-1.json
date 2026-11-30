@@ -1,0 +1,9 @@
+{
+ "type": "ai_backgrounds",
+ "out": "brand/backgrounds/hq/2026-11-30-1",
+ "images": {
+  "kitchen-3": "light open-plan kitchen with pale oak cabinets, white stone counter, pendant lights over an island, glass doors to a green garden, realistic interior photograph, no people, no text",
+  "dusk-3": "single-storey modern family home at dusk with warm lights in the windows, neat front lawn, mountains silhouetted behind under a deep blue sky, realistic architectural photograph, no people, no text",
+  "bedroom-3": "bright guest bedroom with white walls, wooden floor, simple bed with grey throw, large window with sheer curtains and green trees outside, realistic interior photograph, no people, no text"
+ }
+}
