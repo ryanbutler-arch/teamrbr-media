@@ -1,0 +1,42 @@
+{
+ "out": "media/2026-11-30/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "Selling in George",
+   "headline": "Don't judge offers on price",
+   "body": "The biggest number isn't always the best offer.",
+   "say": "Selling in George? Don't judge an offer on the price alone.",
+   "bg": "brand/backgrounds/library/hq-ai-6-entrance-2.jpg"
+  },
+  {
+   "kicker": "Check 1",
+   "headline": "Read the conditions",
+   "body": "Subject to a bond? Subject to selling their own home first?",
+   "say": "Read the conditions. Does the buyer need a bond? Or to sell their own home first?",
+   "bg": "brand/backgrounds/library/hq-20261109-dining-1.jpg"
+  },
+  {
+   "kicker": "Check 2",
+   "headline": "Look at the dates",
+   "body": "How long to get finance? When do they want to move in?",
+   "say": "Look at the dates. How long to get finance? When do they want to move in?",
+   "bg": "brand/backgrounds/library/hq-photo-living-1.jpg"
+  },
+  {
+   "kicker": "The fix",
+   "headline": "Weigh the whole offer",
+   "body": "A lower offer with fewer conditions can be the stronger one.",
+   "say": "A slightly lower offer with fewer conditions can be the stronger one.",
+   "bg": "brand/backgrounds/library/hq-20261026-garden-2.jpg"
+  },
+  {
+   "kicker": "Free market analysis",
+   "headline": "Know your price first",
+   "body": "Plus my get-your-home-ready checklist.",
+   "cta": "DM me 'MARKET'",
+   "say": "DM me market for a free market analysis of your home. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-20261102-dusk-1.jpg"
+  }
+ ]
+}
