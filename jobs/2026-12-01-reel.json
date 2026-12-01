@@ -1,0 +1,42 @@
+{
+ "out": "media/2026-12-01/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "Selling in George",
+   "headline": "You don't need to renovate",
+   "body": "Myth: you need a new kitchen before you sell.",
+   "say": "Selling in George? You don't need to renovate before you sell. Here's what to do instead.",
+   "bg": "brand/backgrounds/library/hq-20261102-kitchen-1.jpg"
+  },
+  {
+   "kicker": "Step 1",
+   "headline": "Fix what's broken",
+   "body": "Leaking taps, sticky doors, blown bulbs.",
+   "say": "Fix what's broken. Leaking taps, sticky doors, blown bulbs.",
+   "bg": "brand/backgrounds/library/hq-20261026-bathroom-1.jpg"
+  },
+  {
+   "kicker": "Step 2",
+   "headline": "Declutter and deep clean",
+   "body": "Buyers need to picture their own life here.",
+   "say": "Declutter and deep clean. Buyers need to picture their own life in your home.",
+   "bg": "brand/backgrounds/library/hq-photo-interior-6.jpg"
+  },
+  {
+   "kicker": "Step 3",
+   "headline": "Win the first impression",
+   "body": "Neat garden, clean front door, fresh paint where it's needed.",
+   "say": "Tidy the garden and the front door. A bit of fresh paint goes a long way.",
+   "bg": "brand/backgrounds/library/hq-20261109-garden-1.jpg"
+  },
+  {
+   "kicker": "Free market analysis",
+   "headline": "Know what to fix first",
+   "body": "Plus my get-your-home-ready checklist.",
+   "cta": "Comment MARKET",
+   "say": "Comment market and I'll send you my checklist and a free market analysis. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-ai-1-dusk-1.jpg"
+  }
+ ]
+}
