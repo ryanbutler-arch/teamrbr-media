@@ -1,0 +1,11 @@
+{
+ "out": "media/2026-12-02/carousel",
+ "type": "carousel",
+ "slides": [
+  {"kicker": "Selling in George", "headline": "How I'd price your home", "body": "Not a guess, and not what the neighbour asked. Here's what I actually look at. Save this.", "bg": "brand/backgrounds/library/hq-ai-4-exterior-2.jpg"},
+  {"kicker": "1 of 3", "headline": "What similar homes sold for", "body": "Recent sold prices of homes like yours, close by. Sold prices, not asking prices.", "bg": "brand/backgrounds/library/hq-20261026-street-1.jpg"},
+  {"kicker": "2 of 3", "headline": "What buyers can buy instead", "body": "The homes on the market right now in your price band. Buyers compare yours to them.", "bg": "brand/backgrounds/library/hq-20261026-aerial-2.jpg"},
+  {"kicker": "3 of 3", "headline": "Your home itself", "body": "Size, layout, condition, what's been updated, the position. Two homes in Blanco can be worlds apart.", "bg": "brand/backgrounds/library/hq-ai-2-kitchen-1.jpg"},
+  {"kicker": "Free market analysis", "headline": "Want your home's real number?", "body": "I'll do it for your home, plus my get-your-home-ready checklist.", "cta": "DM me 'MARKET'", "bg": "brand/backgrounds/library/hq-ai-5-dusk-2.jpg"}
+ ]
+}
