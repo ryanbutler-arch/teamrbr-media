@@ -1,0 +1,42 @@
+{
+ "out": "media/2026-12-03/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "Buying in George",
+   "headline": "Would you skip the outside?",
+   "body": "Most buyers only look inside the house.",
+   "say": "Buying in George? Would you buy a house without checking the outside? Most buyers only look inside.",
+   "bg": "brand/backgrounds/library/hq-ai-2-exterior-1.jpg"
+  },
+  {
+   "kicker": "Check 1",
+   "headline": "Look up at the roof",
+   "body": "Cracked tiles or rust outside, stains on the ceilings inside.",
+   "say": "Look up at the roof. Cracked tiles or rust often mean stains on the ceilings inside.",
+   "bg": "brand/backgrounds/library/hq-20261102-entrance-1.jpg"
+  },
+  {
+   "kicker": "Check 2",
+   "headline": "Walk around the walls",
+   "body": "Look for big cracks and damp marks low down.",
+   "say": "Walk around the outside walls. Look for big cracks, and damp marks low down.",
+   "bg": "brand/backgrounds/library/hq-ai-4-estate-1.jpg"
+  },
+  {
+   "kicker": "Check 3",
+   "headline": "See where the water goes",
+   "body": "Gutters, downpipes and drainage away from the house.",
+   "say": "Then check where the rain goes. Gutters, downpipes, and water draining away from the house.",
+   "bg": "brand/backgrounds/library/hq-ai-4-garden-1.jpg"
+  },
+  {
+   "kicker": "The Viewing Checklist",
+   "headline": "Check it room by room",
+   "body": "Inside and out. Free.",
+   "cta": "Comment CHECK",
+   "say": "Comment check and I'll send you my free viewing checklist. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-ai-6-aerial-1.jpg"
+  }
+ ]
+}
