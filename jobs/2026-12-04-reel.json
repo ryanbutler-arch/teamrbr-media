@@ -1,0 +1,21 @@
+{
+ "out": "media/2026-12-04/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {"kicker": "Selling in George", "headline": "Before your first viewing", "body": "Three things. Five minutes.",
+   "say": "Selling in George? Before your first viewing, do these three things.",
+   "bg": "brand/backgrounds/library/hq-20261102-dusk-1.jpg"},
+  {"kicker": "Step 1", "headline": "Let the light in", "body": "Open every curtain. Switch on the lights.",
+   "say": "One. Open every curtain and switch on the lights. Bright rooms feel bigger.",
+   "bg": "brand/backgrounds/library/hq-photo-interior-6.jpg"},
+  {"kicker": "Step 2", "headline": "Clear the counters", "body": "Buyers should see space, not stuff.",
+   "say": "Two. Clear the kitchen and bathroom counters, so buyers see space, not stuff.",
+   "bg": "brand/backgrounds/library/hq-20261102-kitchen-1.jpg"},
+  {"kicker": "Step 3", "headline": "Then step out", "body": "Buyers talk more openly when you're not there.",
+   "say": "Three. Step out during the viewing. Buyers talk more openly when you're not there.",
+   "bg": "brand/backgrounds/library/hq-20261026-garden-2.jpg"},
+  {"kicker": "Free market analysis", "headline": "Know your price first", "body": "Plus my get-your-home-ready checklist.", "cta": "DM me 'MARKET'",
+   "say": "Want to know your price first? DM me market for a free market analysis. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-ai-1-dusk-1.jpg"}
+ ]
+}
