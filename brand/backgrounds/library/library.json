@@ -523,5 +523,18 @@
    1088,
    1920
   ]
+ },
+ {
+  "file": "hq-20261207-kitchen-1.jpg",
+  "tags": [
+   "kitchen",
+   "interior"
+  ],
+  "license": "AI generated (FLUX.1-schnell)",
+  "ai": true,
+  "size": [
+   1088,
+   1920
+  ]
  }
 ]
