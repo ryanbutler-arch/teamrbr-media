@@ -1,0 +1,21 @@
+{
+ "out": "media/2026-12-08/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {"kicker": "Buying in George", "headline": "Is the bond your only cost?", "body": "The monthly costs buyers forget.",
+   "say": "Buying in George? If you only budget for the bond, you're missing a few monthly costs.",
+   "bg": "brand/backgrounds/library/hq-ai-2-exterior-1.jpg"},
+  {"kicker": "Every month", "headline": "Rates, and maybe levies", "body": "Rates to the municipality. A levy in an estate or complex.",
+   "say": "First, rates to the municipality. And in an estate or complex, a monthly levy too.",
+   "bg": "brand/backgrounds/library/hq-ai-4-estate-1.jpg"},
+  {"kicker": "Every month", "headline": "Insurance and utilities", "body": "Home insurance, water and electricity.",
+   "say": "Then home insurance, plus water and electricity.",
+   "bg": "brand/backgrounds/library/hq-ai-6-lounge-1.jpg"},
+  {"kicker": "Every month", "headline": "Keep some for upkeep", "body": "Something always needs fixing.",
+   "say": "And put a little aside for upkeep. Something always needs fixing.",
+   "bg": "brand/backgrounds/library/hq-20261109-garden-1.jpg"},
+  {"kicker": "Free buyer guide", "headline": "Know your real number", "body": "The costs on top of the price, once-off and monthly.", "cta": "DM me 'COSTS'",
+   "say": "Want the full picture before you buy? DM me costs for my free guide. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-ai-5-dusk-2.jpg"}
+ ]
+}
