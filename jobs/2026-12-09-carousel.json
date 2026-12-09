@@ -1,0 +1,13 @@
+{
+ "out": "media/2026-12-09/carousel",
+ "type": "carousel",
+ "slides": [
+  {"kicker": "Selling in George", "headline": "Selling in 2027? Start now", "body": "Five things to do over the holidays, so you're ready to list in the new year. Save this.", "bg": "brand/backgrounds/library/hq-20261102-aerial-1.jpg"},
+  {"kicker": "1 of 5", "headline": "Walk through like a buyer", "body": "Start at the gate and end in the back garden. Write down everything that looks broken or tired.", "bg": "brand/backgrounds/library/hq-ai-1-entrance-1.jpg"},
+  {"kicker": "2 of 5", "headline": "Fix the small stuff", "body": "Dripping taps, loose handles, blown bulbs, a cracked tile. Holiday weeks are perfect for the little jobs.", "bg": "brand/backgrounds/library/hq-20261102-bathroom-1.jpg"},
+  {"kicker": "3 of 5", "headline": "Find your paperwork", "body": "Building plans, bond details, guarantees. Looking for them at the last minute can slow your sale down.", "bg": "brand/backgrounds/library/hq-ai-5-dining-1.jpg"},
+  {"kicker": "4 of 5", "headline": "Get the garden neat", "body": "Trim, weed and tidy the way in. Your photos and first impressions start outside.", "bg": "brand/backgrounds/library/hq-20261109-pool-1.jpg"},
+  {"kicker": "5 of 5", "headline": "Know your price first", "body": "Before you list, find out what buyers are likely to pay for a home like yours in your area.", "bg": "brand/backgrounds/library/hq-20261207-kitchen-1.jpg"},
+  {"kicker": "Free market analysis", "headline": "Get your number first", "body": "I'll do a free market analysis of your home, plus send my get-your-home-ready checklist.", "cta": "Comment MARKET", "bg": "brand/backgrounds/library/hq-ai-1-pool-1.jpg"}
+ ]
+}
