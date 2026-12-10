@@ -1,0 +1,18 @@
+{
+ "out": "media/2026-12-10/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {"kicker": "Buying in George", "headline": "Test these 3 at viewings", "body": "Thirty seconds each. Most buyers skip them.",
+   "say": "Buying in George? Test these three things at every viewing.",
+   "bg": "brand/backgrounds/library/hq-ai-6-entrance-2.jpg"},
+  {"kicker": "Test 1", "headline": "Run the taps", "body": "Open the taps and flush the toilet. Check the water pressure.",
+   "say": "Run the taps and flush the loo. Check the pressure.",
+   "bg": "brand/backgrounds/library/hq-ai-3-bathroom-1.jpg"},
+  {"kicker": "Tests 2 and 3", "headline": "Look up, then open up", "body": "Look for stains on the ceilings. Open and close the windows.",
+   "say": "Look up for ceiling stains. Then open and close the windows.",
+   "bg": "brand/backgrounds/library/hq-20261026-bedroom-1.jpg"},
+  {"kicker": "Free buyer checklist", "headline": "The Viewing Checklist", "body": "Room by room, inside and out.", "cta": "DM me 'CHECK'",
+   "say": "DM me check for my free Viewing Checklist. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-ai-2-living-1.jpg"}
+ ]
+}
