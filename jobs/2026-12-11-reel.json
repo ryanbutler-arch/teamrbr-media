@@ -1,0 +1,18 @@
+{
+ "out": "media/2026-12-11/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {"kicker": "Selling in George", "headline": "POV: your home won't sell", "body": "Months on the market. Hardly any calls.",
+   "say": "POV. Your George home has sat on the market for months.",
+   "bg": "brand/backgrounds/library/hq-20261026-street-1.jpg"},
+  {"kicker": "The usual reason", "headline": "It's often the price", "body": "Buyers compare. Homes priced too high get skipped.",
+   "say": "Hardly anyone calls. Often, it's the price. Buyers compare, and skip homes priced too high.",
+   "bg": "brand/backgrounds/library/hq-ai-5-dining-1.jpg"},
+  {"kicker": "Why it hurts", "headline": "Sitting raises questions", "body": "The longer it sits, the more buyers wonder why.",
+   "say": "And the longer it sits, the more buyers wonder what's wrong.",
+   "bg": "brand/backgrounds/library/hq-ai-4-estate-1.jpg"},
+  {"kicker": "Free for George sellers", "headline": "Know your price first", "body": "Free market analysis plus my get-ready checklist.", "cta": "Comment MARKET",
+   "say": "Comment market for a free market analysis. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-ai-5-dusk-2.jpg"}
+ ]
+}
