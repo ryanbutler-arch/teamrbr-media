@@ -536,5 +536,31 @@
    1088,
    1920
   ]
+ },
+ {
+  "file": "hq-20261214-bedroom-1.jpg",
+  "tags": [
+   "bedroom",
+   "interior"
+  ],
+  "license": "AI generated (FLUX.1-schnell)",
+  "ai": true,
+  "size": [
+   1088,
+   1920
+  ]
+ },
+ {
+  "file": "hq-20261214-bathroom-1.jpg",
+  "tags": [
+   "bathroom",
+   "interior"
+  ],
+  "license": "AI generated (FLUX.1-schnell)",
+  "ai": true,
+  "size": [
+   1088,
+   1920
+  ]
  }
 ]
