@@ -1,1 +1,9 @@
-built media/2026-12-11/reel.mp4
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gtts 2.5.4 requires click<8.2,>=7.1, but you have click 8.5.1 which is incompatible.
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+Loaded as API: https://black-forest-labs-flux-1-schnell.hf.space
+saved bedroom-5 hf (1088, 1920)
+saved bathroom-4 hf (1088, 1920)
+built brand/backgrounds/hq/2026-12-14-1
