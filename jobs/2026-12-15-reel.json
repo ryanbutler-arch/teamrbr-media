@@ -1,0 +1,18 @@
+{
+ "out": "media/2026-12-15/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {"kicker": "Selling in George", "headline": "Don't pick the highest price", "body": "The costly mistake when choosing an agent.",
+   "say": "The biggest mistake George sellers make? Picking the agent with the highest price.",
+   "bg": "brand/backgrounds/library/hq-20261102-entrance-1.jpg"},
+  {"kicker": "Here's why", "headline": "Buyers set the price", "body": "A high quote feels good. Buyers decide.",
+   "say": "It feels good. But buyers set the price, not agents.",
+   "bg": "brand/backgrounds/library/hq-ai-2-living-1.jpg"},
+  {"kicker": "Do this instead", "headline": "Ask for the evidence", "body": "What similar homes nearby actually sold for.",
+   "say": "Ask to see what similar homes nearby actually sold for.",
+   "bg": "brand/backgrounds/library/hq-20261207-kitchen-1.jpg"},
+  {"kicker": "Free for George sellers", "headline": "Know your real price", "body": "Free market analysis plus my get-ready checklist.", "cta": "Comment MARKET",
+   "say": "Comment market, and I'll send you a free market analysis. Or tap the link in my bio.",
+   "bg": "brand/backgrounds/library/hq-20261102-dusk-1.jpg"}
+ ]
+}
