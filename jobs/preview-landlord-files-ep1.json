@@ -1,5 +1,5 @@
 {
- "out": "media/preview/landlord-files-ep1-real3.mp4",
+ "out": "media/preview/landlord-files-ep1-real4.mp4",
  "type": "reel",
  "slides": [
   {
@@ -8,7 +8,7 @@
    "body": "Own a rental in George? Watch this.",
    "say": "Own a rental in George? Skip this step, and claiming for damage gets hard.",
    "bg": "tag:exterior",
-   "video": "garden flowers wind"
+   "video": "garden flowers house"
   },
   {
    "kicker": "Move-in and move-out",
@@ -16,7 +16,7 @@
    "body": "Walk through with your tenant at the start and the end of the lease.",
    "say": "Walk through with your tenant when they move in, and again when they move out.",
    "bg": "tag:living",
-   "video": "curtain window breeze"
+   "video": "living room home interior"
   },
   {
    "kicker": "How we do it",
@@ -24,7 +24,7 @@
    "body": "Dated photos of every mark and crack, and a report that compares move-in with move-out.",
    "say": "We capture every room on the RedRabbit app, with dated photos, and compare the two reports.",
    "bg": "tag:kitchen",
-   "video": "kitchen tap water"
+   "video": "house interior kitchen"
   },
   {
    "kicker": "Team RBR",
@@ -33,7 +33,7 @@
    "cta": "Comment LANDLORD",
    "say": "Want my landlord checklist? Comment landlord and I'll send it.",
    "bg": "tag:dusk",
-   "video": "swimming pool water"
+   "video": "swimming pool house garden"
   }
  ]
 }

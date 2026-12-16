@@ -21,6 +21,9 @@ USED = os.path.join(REPO, "brand", "backgrounds", "video-used.json")
 PEOPLE = ("people", "person", "woman", "women", "man", "men", "girl", "boy", "child", "kid", "baby",
           "family", "couple", "lady", "face", "portrait", "crowd", "human", "model", "selfie")
 MAX_UP = 1.05
+GOOD = ("house", "home", "garden", "interior", "room", "kitchen", "living", "villa", "residential", "pool", "patio")
+BAD = ("ruin", "abandoned", "old", "rust", "decay", "cemetery", "war", "fire", "snow", "winter", "night club",
+       "church", "castle", "temple", "logo", "text", "animation", "3d", "render", "cartoon")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 KEEP_USED = 150
 
@@ -67,18 +70,26 @@ def fetch(query, seed_text, dest_dir, used_now=None):
     cands = []
     for hit in data.get("hits", []):
         tags = (hit.get("tags") or "").lower()
-        if any(p in tags for p in PEOPLE) or hit.get("id") in used:
+        if any(p in set(tags.replace(",", " ").split()) for p in PEOPLE) or hit.get("id") in used:
             continue
         if (hit.get("duration") or 0) < 4:
             continue
+        tagwords = set(tags.replace(",", " ").split())
+        if any((b in tags) if " " in b else (b in tagwords) for b in BAD):
+            continue
+        words = [w for w in query.lower().split() if len(w) > 2]
+        match = sum(1 for w in words if w in tagwords) + sum(1 for g in GOOD if g in tagwords) * 0.5
         for size in ("large", "medium"):
             v = (hit.get("videos") or {}).get(size) or {}
             if v.get("url") and _fits(v):
-                cands.append((hit["id"], v["url"])); break
+                cands.append((match, hit["id"], v["url"])); break
     if not cands:
         return None, f"no sharp people-free clip for '{query}' ({len(data.get('hits', []))} results)"
+    # best tag match first (all query words, home-related), then popularity; vary among the top few
+    best = max(c[0] for c in cands)
+    top = [c for c in cands if c[0] >= best - 0.5][:5]
     seed = int(hashlib.md5((seed_text + query).encode()).hexdigest(), 16)
-    cid, curl = cands[seed % min(len(cands), 12)]  # stay among the most popular dozen
+    _, cid, curl = top[seed % len(top)]
     path = os.path.join(dest_dir, f"clip-{cid}.mp4")
     try:
         req = urllib.request.Request(curl, headers={"User-Agent": UA})
