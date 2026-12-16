@@ -1,5 +1,5 @@
-slide 0 video 'garden flowers wind': no PIXABAY_KEY secret
-slide 1 video 'curtain window breeze': no PIXABAY_KEY secret
-slide 2 video 'kitchen tap water': no PIXABAY_KEY secret
-slide 3 video 'swimming pool water': no PIXABAY_KEY secret
-built media/preview/landlord-files-ep1-real.mp4
+slide 0 video 'garden flowers wind': search failed: <HTTPError 403: 'Forbidden'>
+slide 1 video 'curtain window breeze': search failed: <HTTPError 403: 'Forbidden'>
+slide 2 video 'kitchen tap water': search failed: <HTTPError 403: 'Forbidden'>
+slide 3 video 'swimming pool water': search failed: <HTTPError 403: 'Forbidden'>
+built media/preview/landlord-files-ep1-real2.mp4
