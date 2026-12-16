@@ -12,6 +12,8 @@ Job JSON (jobs/<name>.json):
   ]
 }
 Each slide stays on screen for as long as its voiceover lasts (min 2.5 s).
+A slide may add "video": "<search words>" for real moving footage behind the text
+(scripts/video_bg.py, Pixabay, needs the PIXABAY_KEY secret); its photo "bg" is the fallback.
 """
 import asyncio, json, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
@@ -67,7 +69,7 @@ def build(job_path):
         Image.open(pngs[0]).convert("RGB").save(out, quality=90)
         return out
     voice = job.get("voice", "gtts-za")
-    segs = []
+    segs, used_clips = [], []
     for i, (png, s, (ov, bg)) in enumerate(zip(pngs, job["slides"], layers)):
         say = s.get("say") or " ".join(x for x in (s.get("headline"), s.get("body")) if x)
         mp3 = os.path.join(tmp, f"v{i}.mp3")
@@ -77,7 +79,18 @@ def build(job_path):
         seg = os.path.join(tmp, f"s{i}.mp4")
         enc = ["-af", f"atempo={tempo},apad", "-t", f"{d:.2f}", "-r", "30", "-c:v", "libx264", "-pix_fmt", "yuv420p",
                "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", seg]
-        if bg:  # slow push-in on the photo, text layer fixed on top
+        clip = None
+        if bg and s.get("video"):  # real moving footage behind the text, photo as fallback
+            import video_bg
+            clip, info = video_bg.fetch(s["video"], json.dumps(job["slides"])[:300] + str(i), tmp, used_clips)
+            print(f"slide {i} video '{s['video']}':", info if clip is None else f"pixabay clip {info}", flush=True)
+            if clip:
+                used_clips.append(info)
+        if clip:
+            fc = video_bg.filter_for(d) + ";[b][1]overlay=0:0,format=yuv420p[v]"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", clip, "-loop", "1", "-i", ov,
+                            "-i", mp3, "-filter_complex", fc, "-map", "[v]", "-map", "2:a"] + enc, check=True)
+        elif bg:  # slow push-in on the photo, text layer fixed on top
             n = int(d * 30) + 2
             zin = i % 2 == 0
             z = f"1+0.08*on/{n}" if zin else f"1.08-0.08*on/{n}"
