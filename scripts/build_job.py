@@ -82,7 +82,11 @@ def build(job_path):
         clip = None
         if bg and s.get("video"):  # real moving footage behind the text, photo as fallback
             import video_bg
-            clip, info = video_bg.fetch(s["video"], json.dumps(job["slides"])[:300] + str(i), tmp, used_clips)
+            seedt = json.dumps(job["slides"])[:300] + str(i)
+            if s["video"].startswith("lib:"):
+                clip, info = video_bg.from_library(s["video"][4:], seedt, tmp, used_clips)
+            else:
+                clip, info = video_bg.fetch(s["video"], seedt, tmp, used_clips)
             print(f"slide {i} video '{s['video']}':", info if clip is None else f"pixabay clip {info}", flush=True)
             if clip:
                 used_clips.append(info)
@@ -116,6 +120,9 @@ if __name__ == "__main__":
         elif t == "backgrounds":
             import fetch_bg
             print("built", fetch_bg.build(p))
+        elif t == "video_scout":
+            import video_bg
+            print("built", video_bg.scout(p))
         elif t == "clip":
             import clip_job
             print("built", clip_job.build(p))

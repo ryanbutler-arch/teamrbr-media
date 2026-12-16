@@ -1,0 +1,23 @@
+{
+ "type": "video_scout",
+ "out": "brand/backgrounds/video-scout/2026-12-17-1",
+ "per_query": 9,
+ "queries": {
+  "garden": "garden flowers wind",
+  "flowers": "flowers breeze garden house",
+  "pool": "swimming pool water house",
+  "fountain": "garden fountain water",
+  "living": "living room interior home",
+  "kitchen": "modern kitchen interior",
+  "bedroom": "bedroom interior home",
+  "bathroom": "bathroom interior",
+  "curtain": "curtain window breeze",
+  "exterior": "modern house exterior",
+  "aerial": "aerial houses suburb",
+  "sunset": "house sunset sky",
+  "trees": "trees wind house garden",
+  "rain": "rain window",
+  "keys": "house keys door",
+  "patio": "patio garden house"
+ }
+}
