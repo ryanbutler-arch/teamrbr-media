@@ -55,7 +55,7 @@ jobs:
         timeout-minutes: 22
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY || secrets.PIXABEY_KEY }}
         run: |
           set -e
           built=0
