@@ -1,0 +1,1330 @@
+{
+ "garden": [
+  {
+   "id": 163874,
+   "tags": "flower, iris, wind, flora, plant, garden, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 32,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/20/163874-828669782_large.jpg",
+   "page": "https://pixabay.com/videos/id-163874/"
+  },
+  {
+   "id": 172876,
+   "tags": "lotus, water-lily, aquatic-plant, pond, flower, bloom, bud, white, pink, green, leaf, foliage, nature, botanical, garden, breeze, wind, tranquil, summer, flowering",
+   "w": 3840,
+   "h": 2160,
+   "duration": 33,
+   "thumb": "https://cdn.pixabay.com/video/2023/07/23/172876-848187846_large.jpg",
+   "page": "https://pixabay.com/videos/id-172876/"
+  },
+  {
+   "id": 90085,
+   "tags": "flower, cosmos, wildflower, meadow, flower-field, orange, yellow, green, petal, stem, blossom, bloom, garden, nature, breeze, wind, sway, close-up, shallow-focus, grass",
+   "w": 3840,
+   "h": 2160,
+   "duration": 48,
+   "thumb": "https://cdn.pixabay.com/video/2021/09/28/90085-618449912_large.jpg",
+   "page": "https://pixabay.com/videos/id-90085/"
+  },
+  {
+   "id": 385224,
+   "tags": "poppy, flower, spring, wind, bee, insect, red, pink, green, blossom, flower-field, nature, garden, meadow, close-up, shallow-focus, bokeh, stem, bud, outdoors",
+   "w": 3840,
+   "h": 2160,
+   "duration": 29,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/26/385224_large.jpg",
+   "page": "https://pixabay.com/videos/id-385224/"
+  },
+  {
+   "id": 87235,
+   "tags": "cosmos flower, flower, pink, magenta, yellow, petal, blossom, bloom, wildflower, plant, stem, leaf, garden, nature, wind, swaying, close-up, bokeh, shallow-focus, outdoor",
+   "w": 3840,
+   "h": 2160,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2021/09/02/87235-601077797_large.jpg",
+   "page": "https://pixabay.com/videos/id-87235/"
+  },
+  {
+   "id": 385226,
+   "tags": "poppy, flower, spring, red, white, bloom, blossom, wildflower, flower-field, stem, petal, nature, garden, meadow, close-up, shallow-focus, bokeh, wind, swaying, floral",
+   "w": 3840,
+   "h": 2160,
+   "duration": 29,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/26/385226_large.jpg",
+   "page": "https://pixabay.com/videos/id-385226/"
+  },
+  {
+   "id": 163875,
+   "tags": "peony, flower, pink, garden, blossom, bloom, petal, yellow, stamen, foliage, leaf, plant, botanical, ornamental, perennial, breeze, wind, swaying, spring, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/20/163875-828705271_large.jpg",
+   "page": "https://pixabay.com/videos/id-163875/"
+  },
+  {
+   "id": 80681,
+   "tags": "lupine, flower, wildflower, purple, bloom, leaf, foliage, green, nature, meadow, sunlight, summer, botany, flora, perennial, flower spike, breeze, swaying, close-up, plant, wind, garden",
+   "w": 3840,
+   "h": 2160,
+   "duration": 22,
+   "thumb": "https://cdn.pixabay.com/video/2021/07/08/80681-572853727_large.jpg",
+   "page": "https://pixabay.com/videos/id-80681/"
+  },
+  {
+   "id": 135587,
+   "tags": "cosmos, pink, flower, wildflower, bloom, nature, meadow, garden, plant, stem, bud, yellow center, close-up, bokeh, shallow-focus, soft-focus, wind, swaying, tranquil, green",
+   "w": 1080,
+   "h": 1918,
+   "duration": 33,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/19/135587-762107320_large.jpg",
+   "page": "https://pixabay.com/videos/id-135587/"
+  }
+ ],
+ "flowers": [
+  {
+   "id": 72882,
+   "tags": "lilac, flower, blossom, purple, shrub, leaf, foliage, branch, garden, spring, nature, outdoors, wind, breeze, swaying, close-up, flowering-plant, botany, green, flowering-shrub, house",
+   "w": 3840,
+   "h": 2160,
+   "duration": 40,
+   "thumb": "https://cdn.pixabay.com/video/2021/05/02/72882-545276922_large.jpg",
+   "page": "https://pixabay.com/videos/id-72882/"
+  },
+  {
+   "id": 232418,
+   "tags": "sunflower, flower, yellow, petal, stem, leaf, blue-sky, garden, summer, sunlight, nature, bloom, pollen, outdoor, breeze, close-up, low-angle, house, green, botanical",
+   "w": 2160,
+   "h": 3840,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2024/09/21/232418_large.jpg",
+   "page": "https://pixabay.com/videos/id-232418/"
+  },
+  {
+   "id": 20577,
+   "tags": "dandelion, seed head, seed, wildflower, flower, plant, stem, grass, lawn, garden, stone wall, old architecture, house, palm tree, greenery, sunlight, blue sky, close-up, shallow depth of field, breeze, nature, summer",
+   "w": 3840,
+   "h": 2160,
+   "duration": 32,
+   "thumb": "https://cdn.pixabay.com/video/2019/01/09/20577-310913551_large.jpg",
+   "page": "https://pixabay.com/videos/id-20577/"
+  },
+  {
+   "id": 182517,
+   "tags": "cosmos, wildflower, meadow, flower-field, pink, magenta, white, yellow, blossom, petal, stem, greenery, breeze, swaying, close-up, shallow-focus, bokeh, nature, garden, vibrant",
+   "w": 3840,
+   "h": 2160,
+   "duration": 28,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/27/182517-868916307_large.jpg",
+   "page": "https://pixabay.com/videos/id-182517/"
+  },
+  {
+   "id": 384550,
+   "tags": "wildflower, yellow, daisy, flower, blossom, meadow, grass, stem, bud, nature, spring, summer, breeze, swaying, close-up, bokeh, sunlight, botanical, outdoors, tranquil",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/22/384550_large.jpg",
+   "page": "https://pixabay.com/videos/id-384550/"
+  },
+  {
+   "id": 164215,
+   "tags": "poppy, flower, red, wildflower, plant, macro, close-up, wind, breeze, sway, stem, petal, blossom, bloom, meadow, field, nature, green, bud, shallow-focus",
+   "w": 3840,
+   "h": 2160,
+   "duration": 37,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/23/164215-829639524_large.jpg",
+   "page": "https://pixabay.com/videos/id-164215/"
+  },
+  {
+   "id": 212453,
+   "tags": "buttercup, wildflower, flower, yellow, golden, petal, bloom, meadow, grass, stem, foliage, sunlight, breeze, close-up, shallow-focus, nature, spring, green, field, botanical",
+   "w": 3840,
+   "h": 2160,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/18/212453_large.jpg",
+   "page": "https://pixabay.com/videos/id-212453/"
+  },
+  {
+   "id": 172876,
+   "tags": "lotus, water-lily, aquatic-plant, pond, flower, bloom, bud, white, pink, green, leaf, foliage, nature, botanical, garden, breeze, wind, tranquil, summer, flowering",
+   "w": 3840,
+   "h": 2160,
+   "duration": 33,
+   "thumb": "https://cdn.pixabay.com/video/2023/07/23/172876-848187846_large.jpg",
+   "page": "https://pixabay.com/videos/id-172876/"
+  },
+  {
+   "id": 114624,
+   "tags": "primrose, flower, wildflower, spring, pink, purple, blossom, plant, garden, nature, perennial, petal, flower-cluster, foliage, close-up, macro, breeze, green, floral, sunlight",
+   "w": 3840,
+   "h": 2160,
+   "duration": 24,
+   "thumb": "https://cdn.pixabay.com/video/2022/04/21/114624-701748894_large.jpg",
+   "page": "https://pixabay.com/videos/id-114624/"
+  }
+ ],
+ "pool": [
+  {
+   "id": 281990,
+   "tags": "lake, residential area, house, aerial view, drone, shoreline, walking path, suburb, neighborhood, landscape, water, green space, lawn, tree, swimming pool, roof, waterfront, California, Irvine, sunlight, aerial footage",
+   "w": 3840,
+   "h": 2160,
+   "duration": 13,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/27/281990_large.jpg",
+   "page": "https://pixabay.com/videos/id-281990/"
+  },
+  {
+   "id": 215610,
+   "tags": "apartment complex, swimming pool, aerial view, drone, residential community, parking lot, car, residential building, real estate, suburban, architecture, outdoor, blue water, pool deck, landscaping, road, sunny, roof, amenity, housing",
+   "w": 3840,
+   "h": 2160,
+   "duration": 22,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/06/215610_large.jpg",
+   "page": "https://pixabay.com/videos/id-215610/"
+  },
+  {
+   "id": 281989,
+   "tags": "aerial, drone, lake, residential-community, house, swimming-pool, dock, waterfront, suburb, California, Irvine, landscape, tree, nature, water, recreation, swimming, real-estate, sunny, neighborhood",
+   "w": 3840,
+   "h": 2160,
+   "duration": 8,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/27/281989_large.jpg",
+   "page": "https://pixabay.com/videos/id-281989/"
+  },
+  {
+   "id": 25640,
+   "tags": "swimming pool, swimmer, backstroke, swimming, resort, hotel, cabana, thatched-roof, poolside, water, relaxation, vacation, tourism, luxury, tropical, garden, bougainvillea, pool ladder, blue water, summer",
+   "w": 3840,
+   "h": 2160,
+   "duration": 31,
+   "thumb": "https://cdn.pixabay.com/video/2019/07/30/25640-351374271_large.jpg",
+   "page": "https://pixabay.com/videos/id-25640/"
+  },
+  {
+   "id": 263676,
+   "tags": "water, pool, ripple, wave, sunlight, reflection, turquoise, blue, surface, caustic, shimmer, movement, pattern, abstract, tranquil, swimming, summer, aquatic, light, texture, pool-water",
+   "w": 3840,
+   "h": 2160,
+   "duration": 18,
+   "thumb": "https://cdn.pixabay.com/video/2025/03/09/263676_large.jpg",
+   "page": "https://pixabay.com/videos/id-263676/"
+  },
+  {
+   "id": 356398,
+   "tags": "waterfall, turquoise water, forest pool, river, forest, stream, cascade, woodland, tree, foliage, rock, sunlight, reflection, nature, tranquility, landscape, wilderness, summer, scenic, clear water, travel",
+   "w": 3840,
+   "h": 2160,
+   "duration": 59,
+   "thumb": "https://cdn.pixabay.com/video/2026/06/03/356398_large.jpg",
+   "page": "https://pixabay.com/videos/id-356398/"
+  },
+  {
+   "id": 228847,
+   "tags": "waterfall, stream, cascade, river, flowing water, moss, rock, forest, woodland, freshwater, whitewater, pool, green, sunlight, tranquil, scenic, wilderness, nature, creek, watercourse",
+   "w": 2160,
+   "h": 3840,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2024/08/30/228847_large.jpg",
+   "page": "https://pixabay.com/videos/id-228847/"
+  },
+  {
+   "id": 373499,
+   "tags": "waterfall, rocks, landscape, nature, flowing water, falls, swimming hole, pool, water, scenery, picturesque, victorian high country, australia, ladies bath falls, mount buffalo, oasis",
+   "w": 1080,
+   "h": 1920,
+   "duration": 6,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/30/373499_large.jpg",
+   "page": "https://pixabay.com/videos/id-373499/"
+  },
+  {
+   "id": 37088,
+   "tags": "waterfall, water, river, nature, landscape, cascade, aerial, drone, forest, jungle, cliff, rock, stream, plunge-pool, flow, mist, green, tropical, scenic, outdoors",
+   "w": 3840,
+   "h": 2160,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2020/04/24/37088-413229662_large.jpg",
+   "page": "https://pixabay.com/videos/id-37088/"
+  }
+ ],
+ "fountain": [
+  {
+   "id": 123661,
+   "tags": "willow, willow leaf, branch, leaf, water, flowing water, stream, pond, fountain, water feature, waterfall, splash, reflection, stone, log, garden, nature, tranquil, green, close-up",
+   "w": 3840,
+   "h": 2160,
+   "duration": 23,
+   "thumb": "https://cdn.pixabay.com/video/2022/07/10/123661-728697991_large.jpg",
+   "page": "https://pixabay.com/videos/id-123661/"
+  },
+  {
+   "id": 212393,
+   "tags": "path, walkway, garden, park, tree, foliage, leaf, canopy, tunnel, greenery, fountain, water, paved, nature, tranquil, shaded, tropical, perspective, outdoor, woodland, garden path",
+   "w": 3840,
+   "h": 2160,
+   "duration": 23,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/17/212393_large.jpg",
+   "page": "https://pixabay.com/videos/id-212393/"
+  },
+  {
+   "id": 88586,
+   "tags": "fountain, water, water-jet, flower, planter, orange, green, plant, garden, outdoor, bloom, spray, ornamental-plant, close-up, shallow-focus, sunlight, nature, decoration, water-feature, blurred-background, motion",
+   "w": 3840,
+   "h": 2160,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2021/09/14/88586-606110846_large.jpg",
+   "page": "https://pixabay.com/videos/id-88586/"
+  },
+  {
+   "id": 376146,
+   "tags": "fountain, stone, water, flowing-water, garden, park, lawn, tree, fence, sunlight, outdoor, nature, landscape, tranquil, sunny, stone-basin, dripping, water-feature, wooden-fence, greenery, relaxation",
+   "w": 2160,
+   "h": 2700,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2026/09/13/376146_large.jpg",
+   "page": "https://pixabay.com/videos/id-376146/"
+  },
+  {
+   "id": 126103,
+   "tags": "flowers, fountain, green, water, blossom, garden, meditation, forest",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2022/07/30/126103-735667088_large.jpg",
+   "page": "https://pixabay.com/videos/id-126103/"
+  },
+  {
+   "id": 257904,
+   "tags": "fountain, water, statue, sculpture, water-jet, spray, splash, park, garden, tree, foliage, sunlight, blue-sky, reflection, stone, fountain-basin, outdoor, cooling, Varna, Bulgaria",
+   "w": 2160,
+   "h": 3840,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2025/02/12/257904_large.jpg",
+   "page": "https://pixabay.com/videos/id-257904/"
+  },
+  {
+   "id": 217525,
+   "tags": "flower, rose, park, fountain, bloom, blossom, petals, water jet, sun, trees, leaves, pond, garden, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 34,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/20/217525_large.jpg",
+   "page": "https://pixabay.com/videos/id-217525/"
+  },
+  {
+   "id": 68320,
+   "tags": "petunia, flower, fountain, water, water-spray, jet, park, garden, tree, sunlight, magenta, purple, pink, blossom, foliage, nature, outdoor, bokeh, close-up, summer, water-feature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 6,
+   "thumb": "https://cdn.pixabay.com/video/2021/03/18/68320-528670341_large.jpg",
+   "page": "https://pixabay.com/videos/id-68320/"
+  },
+  {
+   "id": 99391,
+   "tags": "fountain, water, pool, water-jet, splash, ripple, park, garden, ornamental, outdoor, tree, autumn, nature, flowing, bubbling, turquoise, stone, landscaping, calm, daylight",
+   "w": 3840,
+   "h": 2160,
+   "duration": 60,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/30/99391-653120189_large.jpg",
+   "page": "https://pixabay.com/videos/id-99391/"
+  }
+ ],
+ "living": [
+  {
+   "id": 154140,
+   "tags": "living room, fireplace, fire, flame, bookshelf, book, sofa, armchair, striped upholstery, coffee table, flower, bouquet, interior, home, cozy, decor, reading nook, warm light, window, mantel",
+   "w": 3840,
+   "h": 2160,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2023/03/10/154140-807166727_large.jpg",
+   "page": "https://pixabay.com/videos/id-154140/"
+  },
+  {
+   "id": 234918,
+   "tags": "candle, candlelight, flame, match, lighting, hand, pumpkin, gourd, autumn, fall, leaf, decor, seasonal-decor, living-room, home, interior, coffee-table, wicker-chair, sunlight, cozy, warmth, rustic, wax, close-up",
+   "w": 1080,
+   "h": 1920,
+   "duration": 14,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/06/234918_large.jpg",
+   "page": "https://pixabay.com/videos/id-234918/"
+  },
+  {
+   "id": 258301,
+   "tags": "living room, fireplace, bookshelf, sofa, coffee table, candle, coffee, cup, window, winter, snow, cozy, interior design, modern, stone wall, warm lighting, home, evening, fire, book",
+   "w": 3840,
+   "h": 2160,
+   "duration": 28,
+   "thumb": "https://cdn.pixabay.com/video/2025/02/14/258301_large.jpg",
+   "page": "https://pixabay.com/videos/id-258301/"
+  },
+  {
+   "id": 64945,
+   "tags": "living room, television, green screen, chroma key, interior, bookshelf, bookcase, wooden cabinet, chest of drawers, floor lamp, potted tree, houseplant, blue wall, wooden floor, home decor, furniture, screen, static shot, symmetry, cozy, clock, toy, scooter",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2021/02/12/64945-511776707_large.jpg",
+   "page": "https://pixabay.com/videos/id-64945/"
+  },
+  {
+   "id": 259050,
+   "tags": "living room, interior, modern, minimalist, home, architecture, sofa, television, fireplace, coffee table, wooden floor, window, daylight, houseplant, white, beige, spacious, contemporary, ceiling, dining chair, luxury",
+   "w": 3840,
+   "h": 2160,
+   "duration": 15,
+   "thumb": "https://cdn.pixabay.com/video/2025/02/17/259050_large.jpg",
+   "page": "https://pixabay.com/videos/id-259050/"
+  },
+  {
+   "id": 200666,
+   "tags": "living room, interior, modern, home, house, apartment, lounge chair, leather, coffee table, plant, window, daylight, wood floor, open-plan, architecture, furniture, spacious, interior design, natural light, camera movement",
+   "w": 3840,
+   "h": 2160,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/15/200666-913478685_large.jpg",
+   "page": "https://pixabay.com/videos/id-200666/"
+  },
+  {
+   "id": 122355,
+   "tags": "curtain, sheer-curtain, breeze, wind, window, sunlight, daylight, interior, room, fabric, translucent, billowing, movement, calm, peaceful, home, wooden-window, close-up, soft-focus, natural-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/28/122355-725067752_large.jpg",
+   "page": "https://pixabay.com/videos/id-122355/"
+  },
+  {
+   "id": 126924,
+   "tags": "crescent moon, moonlight, winter, snow, arched window, interior, living room, night, mountain, pine tree, starry sky, cozy, blue, landscape, sofa, framed picture, wooden floor, shadow, fantasy, snow-covered, nightscape, moonlit night, snowy mountain",
+   "w": 1080,
+   "h": 1920,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/06/126924-737187450_large.jpg",
+   "page": "https://pixabay.com/videos/id-126924/"
+  },
+  {
+   "id": 217105,
+   "tags": "window, rain, raindrop, condensation, wet-glass, water-streak, blurred-view, pillow, cushion, interior, home, indoors, cozy, rainy-weather, rainfall, overcast, windowpane, close-up, calm, soft-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 50,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/17/217105_large.jpg",
+   "page": "https://pixabay.com/videos/id-217105/"
+  }
+ ],
+ "kitchen": [
+  {
+   "id": 374582,
+   "tags": "kitchen, kitchen interior, white cabinet, granite countertop, red canister, oven, microwave, sink, faucet, appliance, interior design, modern, clean, cooking, wall clock, daylight, stove, countertop, home, residential interior",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2026/09/05/374582_large.jpg",
+   "page": "https://pixabay.com/videos/id-374582/"
+  },
+  {
+   "id": 136259,
+   "tags": "office, programmer, coworker, computer, laptop, monitor, keyboard, typing, coding, software, teamwork, workplace, desk, technology, developer, internet, concentration, collaboration, interior, modern, seated",
+   "w": 3840,
+   "h": 2160,
+   "duration": 11,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/24/136259-764387660_large.jpg",
+   "page": "https://pixabay.com/videos/id-136259/"
+  },
+  {
+   "id": 136268,
+   "tags": "programmer, laptop, coding, typing, hand, software development, computer, source code, keyboard, computer mouse, office, workplace, desk, technology, screen, developer, programming, work, overhead view, modern interior",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/24/136268-764387688_large.jpg",
+   "page": "https://pixabay.com/videos/id-136268/"
+  },
+  {
+   "id": 240531,
+   "tags": "bacon, pork belly, frying pan, cooking, frying, sizzling, close-up, raw meat, fat, grease, heat, breakfast, food, kitchen, strip, time-lapse, pink, white, protein, skillet",
+   "w": 3840,
+   "h": 2160,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_large.jpg",
+   "page": "https://pixabay.com/videos/id-240531/"
+  },
+  {
+   "id": 214946,
+   "tags": "modern architecture, Tokyo International Forum, Tokyo, Japan, atrium, glass roof, steel structure, convention center, interior, pedestrian, walking, sunlight, shadow, high ceiling, glass wall, spacious, perspective, contemporary, public space, urban, building, hall",
+   "w": 2160,
+   "h": 3840,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/02/214946_large.jpg",
+   "page": "https://pixabay.com/videos/id-214946/"
+  },
+  {
+   "id": 223892,
+   "tags": "computer monitor, computer, keyboard, computer mouse, desk, office chair, speaker, workstation, home office, interior design, technology, ergonomics, ambient lighting, red light, houseplant, wall art, poster, modern, workspace, audio equipment, computer setup",
+   "w": 1080,
+   "h": 1920,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2024/07/30/223892_large.jpg",
+   "page": "https://pixabay.com/videos/id-223892/"
+  },
+  {
+   "id": 46989,
+   "tags": "coffee, espresso, espresso machine, coffee machine, brewing, pouring, coffee glass, double-wall glass, crema, hot drink, beverage, caffeine, automatic machine, stainless steel, kitchen appliance, coffee making, espresso shot, steam wand, fresh coffee, close-up",
+   "w": 3840,
+   "h": 2160,
+   "duration": 35,
+   "thumb": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_large.jpg",
+   "page": "https://pixabay.com/videos/id-46989/"
+  },
+  {
+   "id": 143420,
+   "tags": "pan, food, cook, preparation, spices, ingredients, kitchen, stove",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/18/143420-782373959_large.jpg",
+   "page": "https://pixabay.com/videos/id-143420/"
+  },
+  {
+   "id": 209424,
+   "tags": "pour-over coffee, coffee, coffee brewing, gooseneck kettle, coffee dripper, paper filter, glass carafe, ground coffee, hot water, manual brewing, barista, caffeine, kitchen, countertop, slow pour, specialty coffee, coffee preparation, filter coffee, indoor, minimalism",
+   "w": 3840,
+   "h": 2160,
+   "duration": 36,
+   "thumb": "https://cdn.pixabay.com/video/2024/04/25/209424_large.jpg",
+   "page": "https://pixabay.com/videos/id-209424/"
+  }
+ ],
+ "bedroom": [
+  {
+   "id": 382645,
+   "tags": "candle, flame, autumn-decor, cozy, home-interior, bedroom, tray, centerpiece, amber, wax, candlelight, decoration, lantern, tabletop, relaxation, warmth, flicker, double-wick, still-life, soft-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/14/382645_large.jpg",
+   "page": "https://pixabay.com/videos/id-382645/"
+  },
+  {
+   "id": 382647,
+   "tags": "candle, flame, burning, glass jar, candlelight, home decor, interior, bedroom, bed, decorative tray, candle holder, ornamental lamp, cozy, warm light, relaxation, comfort, beige, tabletop, close-up, still life",
+   "w": 1080,
+   "h": 1920,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/14/382647_large.jpg",
+   "page": "https://pixabay.com/videos/id-382647/"
+  },
+  {
+   "id": 217105,
+   "tags": "window, rain, raindrop, condensation, wet-glass, water-streak, blurred-view, pillow, cushion, interior, home, indoors, cozy, rainy-weather, rainfall, overcast, windowpane, close-up, calm, soft-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 50,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/17/217105_large.jpg",
+   "page": "https://pixabay.com/videos/id-217105/"
+  },
+  {
+   "id": 128321,
+   "tags": "curtain, sheer-curtain, window, sunlight, breeze, movement, shadow, interior, home, patio-door, chair, houseplant, white, fabric, tranquility, summer, daylight, airy, natural-light, relaxation, shadow-play",
+   "w": 3840,
+   "h": 2025,
+   "duration": 11,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/18/128321-741195841_large.jpg",
+   "page": "https://pixabay.com/videos/id-128321/"
+  },
+  {
+   "id": 154140,
+   "tags": "living room, fireplace, fire, flame, bookshelf, book, sofa, armchair, striped upholstery, coffee table, flower, bouquet, interior, home, cozy, decor, reading nook, warm light, window, mantel",
+   "w": 3840,
+   "h": 2160,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2023/03/10/154140-807166727_large.jpg",
+   "page": "https://pixabay.com/videos/id-154140/"
+  },
+  {
+   "id": 122355,
+   "tags": "curtain, sheer-curtain, breeze, wind, window, sunlight, daylight, interior, room, fabric, translucent, billowing, movement, calm, peaceful, home, wooden-window, close-up, soft-focus, natural-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/28/122355-725067752_large.jpg",
+   "page": "https://pixabay.com/videos/id-122355/"
+  },
+  {
+   "id": 234918,
+   "tags": "candle, candlelight, flame, match, lighting, hand, pumpkin, gourd, autumn, fall, leaf, decor, seasonal-decor, living-room, home, interior, coffee-table, wicker-chair, sunlight, cozy, warmth, rustic, wax, close-up",
+   "w": 1080,
+   "h": 1920,
+   "duration": 14,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/06/234918_large.jpg",
+   "page": "https://pixabay.com/videos/id-234918/"
+  },
+  {
+   "id": 133872,
+   "tags": "ceiling fan, rotating, blade, light fixture, ceiling, indoor, ventilation, airflow, home, interior, motion blur, electric, appliance, overhead view, beige, white, stationary camera, cooling, spinning, fan light",
+   "w": 4096,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/07/133872-758336535_large.jpg",
+   "page": "https://pixabay.com/videos/id-133872/"
+  },
+  {
+   "id": 190776,
+   "tags": "fireplace, fire, flame, log, firewood, ember, hearth, burning, warmth, cozy, blue flame, orange glow, close-up, indoor, home, heat, flicker, night, dark, rustic, comfort",
+   "w": 3840,
+   "h": 2160,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/11/26/190776-888535446_large.jpg",
+   "page": "https://pixabay.com/videos/id-190776/"
+  }
+ ],
+ "bathroom": [
+  {
+   "id": 285772,
+   "tags": "bathtub, bathroom, bath, faucet, tap, water, water-stream, filling, marble, tile, pink, white, glass, red-drink, showerhead, relaxation, plumbing, interior, modern, cleanliness",
+   "w": 1440,
+   "h": 1920,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2025/06/13/285772_large.jpg",
+   "page": "https://pixabay.com/videos/id-285772/"
+  },
+  {
+   "id": 50082,
+   "tags": "bathroom, water, drop, drip, faucet, basin, bowl, marble, bathhouse, hammam, Ottoman, traditional, antique, architecture, interior, silver, metal, ornament, historic, fountain",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/09/16/50082-459915539_large.jpg",
+   "page": "https://pixabay.com/videos/id-50082/"
+  },
+  {
+   "id": 34818,
+   "tags": "washing, hands, coronavirus, soap, hygiene, corona, wash, protection, covid-19, faucet, water, clean, bathroom, cleaning, hand, prevention",
+   "w": 3840,
+   "h": 2160,
+   "duration": 25,
+   "thumb": "https://cdn.pixabay.com/video/2020/04/02/34818-403432727_large.jpg",
+   "page": "https://pixabay.com/videos/id-34818/"
+  },
+  {
+   "id": 142755,
+   "tags": "city bus, bus interior, passenger, public transport, commute, South Korea, urban travel, bus seat, handrail, window, aisle, fare reader, moving vehicle, daylight, transit, local transport, journey, interior view, urban ride, onboard, Korean bus",
+   "w": 3840,
+   "h": 2160,
+   "duration": 45,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/13/142755-780943401_large.jpg",
+   "page": "https://pixabay.com/videos/id-142755/"
+  },
+  {
+   "id": 51807,
+   "tags": "handwashing, hand, hygiene, soap, water, faucet, sink, bathroom, washing, rinsing, cleanliness, sanitation, personal-care, running-water, basin, chrome, routine, health, prevention, blue",
+   "w": 4096,
+   "h": 2160,
+   "duration": 51,
+   "thumb": "https://cdn.pixabay.com/video/2020/10/08/51807-466305685_large.jpg",
+   "page": "https://pixabay.com/videos/id-51807/"
+  },
+  {
+   "id": 136086,
+   "tags": "faucet, tap, water, stream, flow, running, close-up, metal, chrome, sink, plumbing, droplet, liquid, reflection, macro, shallow-focus, warm-light, bathroom, water-supply, household",
+   "w": 3840,
+   "h": 2160,
+   "duration": 12,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/22/136086-764371397_large.jpg",
+   "page": "https://pixabay.com/videos/id-136086/"
+  },
+  {
+   "id": 115473,
+   "tags": "abandoned, ruin, house, building, rubble, debris, destruction, decay, overgrown, plant, sunlight, sunbeam, window, roof, interior, neglect, desolation, nature, green, broken",
+   "w": 3840,
+   "h": 2160,
+   "duration": 59,
+   "thumb": "https://cdn.pixabay.com/video/2022/04/29/115473-704747962_large.jpg",
+   "page": "https://pixabay.com/videos/id-115473/"
+  },
+  {
+   "id": 217105,
+   "tags": "window, rain, raindrop, condensation, wet-glass, water-streak, blurred-view, pillow, cushion, interior, home, indoors, cozy, rainy-weather, rainfall, overcast, windowpane, close-up, calm, soft-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 50,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/17/217105_large.jpg",
+   "page": "https://pixabay.com/videos/id-217105/"
+  },
+  {
+   "id": 84530,
+   "tags": "chapel, church, cathedral, gothic, stained-glass, window, interior, architecture, medieval, vault, rib-vault, altar, sanctuary, Christianity, Christian, sacred, worship, sunlight, colorful, ornate, slow-zoom",
+   "w": 3840,
+   "h": 2160,
+   "duration": 33,
+   "thumb": "https://cdn.pixabay.com/video/2021/08/10/84530-585553713_large.jpg",
+   "page": "https://pixabay.com/videos/id-84530/"
+  }
+ ],
+ "curtain": [
+  {
+   "id": 122355,
+   "tags": "curtain, sheer-curtain, breeze, wind, window, sunlight, daylight, interior, room, fabric, translucent, billowing, movement, calm, peaceful, home, wooden-window, close-up, soft-focus, natural-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/28/122355-725067752_large.jpg",
+   "page": "https://pixabay.com/videos/id-122355/"
+  },
+  {
+   "id": 128321,
+   "tags": "curtain, sheer-curtain, window, sunlight, breeze, movement, shadow, interior, home, patio-door, chair, houseplant, white, fabric, tranquility, summer, daylight, airy, natural-light, relaxation, shadow-play",
+   "w": 3840,
+   "h": 2025,
+   "duration": 11,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/18/128321-741195841_large.jpg",
+   "page": "https://pixabay.com/videos/id-128321/"
+  },
+  {
+   "id": 122354,
+   "tags": "curtain, sheer curtain, window, wind, breeze, movement, interior, room, home, daylight, natural light, sunlight, ventilation, fabric, drapery, magenta, white, transparency, tree, greenery, calm, residential, window view",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/28/122354-725067749_large.jpg",
+   "page": "https://pixabay.com/videos/id-122354/"
+  },
+  {
+   "id": 247535,
+   "tags": "curtain, sheer curtain, sunlight, light, window, breeze, fabric, translucent, shadow, interior, home, daylight, soft light, white, movement, close-up, calm, privacy, window covering, minimalism",
+   "w": 3840,
+   "h": 2160,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/12/18/247535_large.jpg",
+   "page": "https://pixabay.com/videos/id-247535/"
+  },
+  {
+   "id": 28977,
+   "tags": "lantern, hanging, pergola, wooden beam, outdoor, decoration, fabric, curtain, canopy, blue sky, sunlight, breeze, wind, terrace, patio, summer, architecture, leisure, resort, white, blue",
+   "w": 3840,
+   "h": 2160,
+   "duration": 12,
+   "thumb": "https://cdn.pixabay.com/video/2019/11/12/28977-372617952_large.jpg",
+   "page": "https://pixabay.com/videos/id-28977/"
+  },
+  {
+   "id": 384550,
+   "tags": "wildflower, yellow, daisy, flower, blossom, meadow, grass, stem, bud, nature, spring, summer, breeze, swaying, close-up, bokeh, sunlight, botanical, outdoors, tranquil",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/22/384550_large.jpg",
+   "page": "https://pixabay.com/videos/id-384550/"
+  },
+  {
+   "id": 212453,
+   "tags": "buttercup, wildflower, flower, yellow, golden, petal, bloom, meadow, grass, stem, foliage, sunlight, breeze, close-up, shallow-focus, nature, spring, green, field, botanical",
+   "w": 3840,
+   "h": 2160,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/18/212453_large.jpg",
+   "page": "https://pixabay.com/videos/id-212453/"
+  },
+  {
+   "id": 276646,
+   "tags": "green-field, grass, crop, barn, stone-hut, countryside, rural-landscape, hillside, forest, woodland, tree, spring, wind, breeze, swaying, agriculture, pasture, fence, Switzerland, wide-shot",
+   "w": 3840,
+   "h": 2160,
+   "duration": 57,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/04/276646_large.jpg",
+   "page": "https://pixabay.com/videos/id-276646/"
+  },
+  {
+   "id": 164215,
+   "tags": "poppy, flower, red, wildflower, plant, macro, close-up, wind, breeze, sway, stem, petal, blossom, bloom, meadow, field, nature, green, bud, shallow-focus",
+   "w": 3840,
+   "h": 2160,
+   "duration": 37,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/23/164215-829639524_large.jpg",
+   "page": "https://pixabay.com/videos/id-164215/"
+  }
+ ],
+ "exterior": [
+  {
+   "id": 143861,
+   "tags": "house, modern architecture, villa, exterior, facade, white building, palm tree, tropical garden, foliage, sunlight, shadow, window, round window, blue sky, roof, residential, luxury home, landscaping, sunny, low angle",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/22/143861-784164182_large.jpg",
+   "page": "https://pixabay.com/videos/id-143861/"
+  },
+  {
+   "id": 259275,
+   "tags": "rain, downpour, storm, water, runoff, reflection, glass-house, modern-architecture, house, window, evening, warm-light, garden, tree, exterior, wet-surface, rainfall, stream, nature, cinematic, glass-facade, rain-on-window",
+   "w": 1080,
+   "h": 1920,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2025/02/18/259275_large.jpg",
+   "page": "https://pixabay.com/videos/id-259275/"
+  },
+  {
+   "id": 92009,
+   "tags": "mansion, modern house, coastal bluff, drone, aerial view, neighborhood, cityscape, luxury home, real estate, architecture, palm tree, hillside, residential area, coastline, golden hour, exterior, contemporary design, urban landscape, property, wide shot",
+   "w": 3840,
+   "h": 2160,
+   "duration": 12,
+   "thumb": "https://cdn.pixabay.com/video/2021/10/14/92009-636709315_large.jpg",
+   "page": "https://pixabay.com/videos/id-92009/"
+  },
+  {
+   "id": 50042,
+   "tags": "construction site, apartment building, residential, high-rise, unfinished, concrete, tower crane, drone, aerial view, urban, architecture, housing, development, real estate, building frame, construction progress, cityscape, modern, exterior, infrastructure",
+   "w": 3840,
+   "h": 2160,
+   "duration": 11,
+   "thumb": "https://cdn.pixabay.com/video/2020/09/15/50042-459915480_large.jpg",
+   "page": "https://pixabay.com/videos/id-50042/"
+  },
+  {
+   "id": 203412,
+   "tags": "high-rise, apartment building, facade, balcony, window, architecture, city, urban, housing, residential, skyscraper, concrete, repetition, density, exterior, modern, geometry, gray, cityscape, vertical, blue-gray",
+   "w": 4058,
+   "h": 2160,
+   "duration": 6,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/08/203412-921381926_large.jpg",
+   "page": "https://pixabay.com/videos/id-203412/"
+  },
+  {
+   "id": 65252,
+   "tags": "modern architecture, apartment building, residential building, cityscape, urban, balcony, facade, glass window, high-rise, housing, courtyard, colorful, white, real estate, exterior, daylight, perspective, city, contemporary, building",
+   "w": 3840,
+   "h": 2160,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2021/02/14/65252-513091297_large.jpg",
+   "page": "https://pixabay.com/videos/id-65252/"
+  },
+  {
+   "id": 122113,
+   "tags": "high-rise, apartment, residential-building, urban, architecture, facade, window, skyline, courtyard, park, tree, grass, cloud, sky, daytime, exterior, modern, housing, real-estate, cloud-movement",
+   "w": 3240,
+   "h": 2160,
+   "duration": 8,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/26/122113-724732576_large.jpg",
+   "page": "https://pixabay.com/videos/id-122113/"
+  },
+  {
+   "id": 117621,
+   "tags": "apartment building, residential, architecture, colorful, facade, urban, courtyard, parking lot, car, drone, aerial, building, high-rise, neighborhood, cityscape, exterior, modern, street, multicolored, camera glide, daylight, housing complex",
+   "w": 3840,
+   "h": 2160,
+   "duration": 15,
+   "thumb": "https://cdn.pixabay.com/video/2022/05/21/117621-712421930_large.jpg",
+   "page": "https://pixabay.com/videos/id-117621/"
+  },
+  {
+   "id": 184150,
+   "tags": "house, architecture, building, urban, cityscape, facade, roof, window, apartment building, low angle, exterior, modern, geometric, concrete, sky, blue sky, daylight, residential, minimalism, upward view, city architecture",
+   "w": 3840,
+   "h": 2160,
+   "duration": 15,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184150-872685829_large.jpg",
+   "page": "https://pixabay.com/videos/id-184150/"
+  }
+ ],
+ "aerial": [
+  {
+   "id": 230248,
+   "tags": "sunset, canal, city, aerial-view, drone, suburb, house, bridge, waterway, reflection, sky, cloud, dusk, orange, pink, landscape, residential-area, waterfront, forward-motion, evening-light",
+   "w": 3840,
+   "h": 2160,
+   "duration": 41,
+   "thumb": "https://cdn.pixabay.com/video/2024/09/07/230248_large.jpg",
+   "page": "https://pixabay.com/videos/id-230248/"
+  },
+  {
+   "id": 236740,
+   "tags": "sunrise, aerial view, drone, landscape, horizon, sun, fog, mist, meadow, countryside, rural, village, suburb, house, cloud, sky, dawn, golden hour, field, tree, drone sunrise",
+   "w": 3840,
+   "h": 2160,
+   "duration": 22,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/17/236740_large.jpg",
+   "page": "https://pixabay.com/videos/id-236740/"
+  },
+  {
+   "id": 327922,
+   "tags": "Newmarket, Ontario, Canada, drone, aerial-view, suburb, neighborhood, house, road, traffic, greenery, tree, summer, city, town, infrastructure, urban-planning, real-estate, landscape, aerial-footage",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2026/01/15/327922_large.jpg",
+   "page": "https://pixabay.com/videos/id-327922/"
+  },
+  {
+   "id": 142706,
+   "tags": "aerial, drone, village, suburb, residential area, house, neighborhood, forest, tree, greenery, landscape, hill, road, countryside, summer, panorama, aerial view, woodland, travel, movement",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/12/142706-780599517_large.jpg",
+   "page": "https://pixabay.com/videos/id-142706/"
+  },
+  {
+   "id": 168801,
+   "tags": "drone, aerial view, housing estate, house, solar panel, renewable energy, suburb, village, countryside, farmland, field, residential area, neighborhood, roof, rooftop, landscape, green, agriculture, rural, solar power",
+   "w": 3840,
+   "h": 2160,
+   "duration": 18,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168801-839864542_large.jpg",
+   "page": "https://pixabay.com/videos/id-168801/"
+  },
+  {
+   "id": 282082,
+   "tags": "aerial, drone, top-down, highway, traffic, car, vehicle, road, suburb, residential, neighborhood, house, tree, greenery, woodland, intersection, transportation, infrastructure, commute, camera-movement",
+   "w": 3840,
+   "h": 2160,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/27/282082_large.jpg",
+   "page": "https://pixabay.com/videos/id-282082/"
+  },
+  {
+   "id": 136838,
+   "tags": "suburb, neighborhood, street, road, drone, aerial-view, flight, house, home, autumn, fall, tree, deciduous-tree, evergreen, frost, overcast, park, car, urban, aerial-footage, residential-area, autumn-color, United States, Littleton, Colorado",
+   "w": 3840,
+   "h": 2160,
+   "duration": 33,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/28/136838-765145227_large.jpg",
+   "page": "https://pixabay.com/videos/id-136838/"
+  },
+  {
+   "id": 384536,
+   "tags": "aerial, drone, road, forest, autumn, fall foliage, suburb, house, car, headlight, dusk, evening, landscape, Poland, travel, tree, residential area, traffic, conifer, deciduous tree, forest road",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/22/384536_large.jpg",
+   "page": "https://pixabay.com/videos/id-384536/"
+  },
+  {
+   "id": 338891,
+   "tags": "beach, ocean, coast, coastline, seascape, aerial-view, drone, wave, turquoise-water, sandy-beach, rock, coastal-town, suburb, house, horizon, blue-sky, landscape, nature, travel, Australia",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/08/338891_large.jpg",
+   "page": "https://pixabay.com/videos/id-338891/"
+  }
+ ],
+ "sunset": [
+  {
+   "id": 12866,
+   "tags": "Dubrovnik, Croatia, Adriatic Sea, Coastal city, Sunset, Twilight, Timelapse, Harbor, Island, Coastline, Cityscape, Architecture, Illumination, House, Boat, Mountain, Evening, Sky, Cloud, Travel, Landscape",
+   "w": 3840,
+   "h": 2160,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_large.jpg",
+   "page": "https://pixabay.com/videos/id-12866/"
+  },
+  {
+   "id": 230248,
+   "tags": "sunset, canal, city, aerial-view, drone, suburb, house, bridge, waterway, reflection, sky, cloud, dusk, orange, pink, landscape, residential-area, waterfront, forward-motion, evening-light",
+   "w": 3840,
+   "h": 2160,
+   "duration": 41,
+   "thumb": "https://cdn.pixabay.com/video/2024/09/07/230248_large.jpg",
+   "page": "https://pixabay.com/videos/id-230248/"
+  },
+  {
+   "id": 31028,
+   "tags": "sunset, canal, water, reflection, cloud, pink, orange, sky, landscape, waterfront, house, residential, tree, pine tree, palm tree, dusk, twilight, scenic, calm, timelapse",
+   "w": 3840,
+   "h": 2160,
+   "duration": 13,
+   "thumb": "https://cdn.pixabay.com/video/2020/01/08/31028-384511612_large.jpg",
+   "page": "https://pixabay.com/videos/id-31028/"
+  },
+  {
+   "id": 179481,
+   "tags": "sunset, sun, dusk, twilight, evening, landscape, hill, valley, horizon, silhouette, house, rural, nature, sky, sunbeam, orange, time-lapse, sunset-glow, darkness, scenic, cloud, twilight-landscape, sunset-over-valley",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/07/179481-862152027_large.jpg",
+   "page": "https://pixabay.com/videos/id-179481/"
+  },
+  {
+   "id": 135721,
+   "tags": "sunset, lake, pine-tree, reflection, cloud, sky, water, nature, landscape, twilight, waterfront, silhouette, orange, pink, red, house, shoreline, calm, evening, scenic, water-reflection",
+   "w": 1080,
+   "h": 1920,
+   "duration": 12,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/20/135721-764361678_large.jpg",
+   "page": "https://pixabay.com/videos/id-135721/"
+  },
+  {
+   "id": 230247,
+   "tags": "sunset, canal, aerial-view, drone, city, water, reflection, bridge, house, residential-area, canal-bank, dusk, orange, pink, sky, landscape, urban, evening, sunlight, travel",
+   "w": 1080,
+   "h": 1920,
+   "duration": 42,
+   "thumb": "https://cdn.pixabay.com/video/2024/09/07/230247_large.jpg",
+   "page": "https://pixabay.com/videos/id-230247/"
+  },
+  {
+   "id": 246401,
+   "tags": "aerial, drone, flyover, sunset, snow, snowmelt, spring, rural, landscape, field, village, house, cloud, horizon, sunlight, dusk, water, ice, sky, camera movement, sunset sky",
+   "w": 3840,
+   "h": 2160,
+   "duration": 8,
+   "thumb": "https://cdn.pixabay.com/video/2024/12/12/246401_large.jpg",
+   "page": "https://pixabay.com/videos/id-246401/"
+  },
+  {
+   "id": 212655,
+   "tags": "sunset, drone, aerial-view, village, countryside, forest, hill, valley, rolling-hill, sun, cloud, sky, horizon, twilight, dusk, landscape, house, rural-settlement, woodland, orange-sky",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/19/212655_large.jpg",
+   "page": "https://pixabay.com/videos/id-212655/"
+  },
+  {
+   "id": 384171,
+   "tags": "sunrise, morning, village, countryside, landscape, hill, forest, sunlight, shadow, timelapse, rural, house, sky, blue, green, dawn, nature, peaceful, valley, illumination",
+   "w": 3840,
+   "h": 2160,
+   "duration": 33,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/21/384171_large.jpg",
+   "page": "https://pixabay.com/videos/id-384171/"
+  }
+ ],
+ "trees": [
+  {
+   "id": 190932,
+   "tags": "tree, sycamore, leaf, foliage, branch, wind, breeze, house, window, awning, facade, residential, exterior, autumn, daylight, sunlight, green, yellow, nature, movement, garden, deciduous-tree",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/11/27/190932-888878229_large.jpg",
+   "page": "https://pixabay.com/videos/id-190932/"
+  },
+  {
+   "id": 197946,
+   "tags": "grass, plant, dry, park, garden, botanical, spring, summer, leaves, wind, close up, green, forest, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 55,
+   "thumb": "https://cdn.pixabay.com/video/2024/01/24/197946-906217105_large.jpg",
+   "page": "https://pixabay.com/videos/id-197946/"
+  },
+  {
+   "id": 307864,
+   "tags": "wind turbine, wind farm, renewable energy, wind power, sunset, rice field, agriculture, green field, rural landscape, mountain, cloud, sky, electricity, clean energy, sustainability, energy production, turbine blade, Vietnam, golden hour, silhouette, aerial view",
+   "w": 2160,
+   "h": 3840,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2025/10/04/307864_large.jpg",
+   "page": "https://pixabay.com/videos/id-307864/"
+  },
+  {
+   "id": 282086,
+   "tags": "tulip, flower, wind-turbine, wind-power, renewable-energy, clean-energy, tulip-field, agriculture, farm, rural-landscape, spring, bloom, pink, nature, sustainability, landscape, blue-sky, tree, horizon, field-row",
+   "w": 3840,
+   "h": 2160,
+   "duration": 20,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/27/282086_large.jpg",
+   "page": "https://pixabay.com/videos/id-282086/"
+  },
+  {
+   "id": 354006,
+   "tags": "nature, landscape, forest, wind, sky, weather, ecology, mountain",
+   "w": 3840,
+   "h": 2160,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2026/05/21/354006_large.jpg",
+   "page": "https://pixabay.com/videos/id-354006/"
+  },
+  {
+   "id": 163874,
+   "tags": "flower, iris, wind, flora, plant, garden, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 32,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/20/163874-828669782_large.jpg",
+   "page": "https://pixabay.com/videos/id-163874/"
+  },
+  {
+   "id": 318540,
+   "tags": "wind turbine, wind energy, renewable energy, sunset, sun, sky, cloud, silhouette, rotation, electricity, power generation, clean energy, landscape, horizon, dusk, orange, sunlight, windmill, motion, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 18,
+   "thumb": "https://cdn.pixabay.com/video/2025/11/28/318540_large.jpg",
+   "page": "https://pixabay.com/videos/id-318540/"
+  },
+  {
+   "id": 133336,
+   "tags": "chrysanthemum, dlowers, garden, autumn, wind",
+   "w": 4096,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/03/133336-756469410_large.jpg",
+   "page": "https://pixabay.com/videos/id-133336/"
+  },
+  {
+   "id": 163991,
+   "tags": "trees, birch, wind, bushes, meadow, flower, nature, landscape",
+   "w": 3840,
+   "h": 2160,
+   "duration": 42,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/21/163991-828840024_large.jpg",
+   "page": "https://pixabay.com/videos/id-163991/"
+  }
+ ],
+ "rain": [
+  {
+   "id": 168313,
+   "tags": "rain, raindrop, window, beautiful wallpaper, glass, tree, blur, rainfall, water, droplet, streak, runoff, overcast, weather, nature, outdoor, gloomy, blue, gray, close-up, background, rain-on-window",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/22/168313-838656609_large.jpg",
+   "page": "https://pixabay.com/videos/id-168313/"
+  },
+  {
+   "id": 84916,
+   "tags": "rain, raindrop, window, glass, water, wet, rainfall, weather, storm, blue, sky, cloud, close-up, blurred, motion, nature, rain-on-window, water-trail, glass-surface, rainy-day",
+   "w": 3840,
+   "h": 2160,
+   "duration": 15,
+   "thumb": "https://cdn.pixabay.com/video/2021/08/13/84916-587646675_large.jpg",
+   "page": "https://pixabay.com/videos/id-84916/"
+  },
+  {
+   "id": 16224,
+   "tags": "city, night, rain, window, glass, raindrop, water, droplet, reflection, bokeh, light, skyline, skyscraper, building, highway, beautiful wallpaper, traffic, vehicle, urban, blur, background",
+   "w": 3840,
+   "h": 2160,
+   "duration": 15,
+   "thumb": "https://cdn.pixabay.com/video/2018/05/15/16224-270577444_large.jpg",
+   "page": "https://pixabay.com/videos/id-16224/"
+  },
+  {
+   "id": 189290,
+   "tags": "raindrop, water droplet, rain, window, glass, wet, texture, background, bokeh, beautiful wallpaper, reflection, night, dark, purple, close-up, macro, moisture, weather, rainfall, abstract, moody",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_large.jpg",
+   "page": "https://pixabay.com/videos/id-189290/"
+  },
+  {
+   "id": 217105,
+   "tags": "window, rain, raindrop, condensation, wet-glass, water-streak, blurred-view, pillow, cushion, interior, home, indoors, cozy, rainy-weather, rainfall, overcast, windowpane, close-up, calm, soft-light",
+   "w": 1080,
+   "h": 1920,
+   "duration": 50,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/17/217105_large.jpg",
+   "page": "https://pixabay.com/videos/id-217105/"
+  },
+  {
+   "id": 94680,
+   "tags": "rain, raindrop, beautiful wallpaper, window, glass, water, droplet, wet, rainy-weather, precipitation, close-up, macro, blur, bokeh, foliage, tree, overcast, gloomy, green, gray, outdoor, background",
+   "w": 3840,
+   "h": 2160,
+   "duration": 25,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_large.jpg",
+   "page": "https://pixabay.com/videos/id-94680/"
+  },
+  {
+   "id": 219031,
+   "tags": "raindrop, rain, window, glass, water, droplet, wet, rainfall, weather, condensation, close-up, macro, abstract, beautiful wallpaper, teal, blur, background, streak, drizzle, overcast, moody, texture",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2024/07/01/219031_large.jpg",
+   "page": "https://pixabay.com/videos/id-219031/"
+  },
+  {
+   "id": 84910,
+   "tags": "rain, raindrop, glass, window, water, droplet, rainy, weather, surface, windshield, beautiful wallpaper, nature, drip, blue, turquoise, wet, streak, close-up, rainfall, background, movement",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2021/08/13/84910-587646685_large.jpg",
+   "page": "https://pixabay.com/videos/id-84910/"
+  },
+  {
+   "id": 86014,
+   "tags": "raindrop, rain, window, glass, water, droplet, wet, ripple, streak, flow, condensation, macro, close-up, abstract, reflection, blue, turquoise, weather, rainfall, surface, liquid",
+   "w": 3840,
+   "h": 2160,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2021/08/22/86014-593059138_large.jpg",
+   "page": "https://pixabay.com/videos/id-86014/"
+  }
+ ],
+ "keys": [
+  {
+   "id": 125777,
+   "tags": "key, lock, door, hand, unlocking, turning, entrance, access, home, security, keychain, close-up, metal, gray, opening, entry, cylinder lock, keyhole, interior, house",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/07/27/125777-735656057_large.jpg",
+   "page": "https://pixabay.com/videos/id-125777/"
+  },
+  {
+   "id": 13042,
+   "tags": "piano, keyboard, piano key, black key, white key, musical instrument, music, melody, red felt, close-up, reflection, glossy surface, low light, darkness, camera pan, stage, performance, shadow, piano keyboard, concert",
+   "w": 3840,
+   "h": 2160,
+   "duration": 23,
+   "thumb": "https://cdn.pixabay.com/video/2017/11/22/13042-244747053_large.jpg",
+   "page": "https://pixabay.com/videos/id-13042/"
+  },
+  {
+   "id": 170617,
+   "tags": "cat, white-cat, piano, piano-keyboard, piano-key, musical-instrument, domestic-cat, pet, walking, walking-on-keys, animal, feline, curious, indoors, houseplant, home, close-up, music, white, soft-light, tail",
+   "w": 2160,
+   "h": 4096,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2023/07/08/170617-843561820_large.jpg",
+   "page": "https://pixabay.com/videos/id-170617/"
+  },
+  {
+   "id": 230248,
+   "tags": "sunset, canal, city, aerial-view, drone, suburb, house, bridge, waterway, reflection, sky, cloud, dusk, orange, pink, landscape, residential-area, waterfront, forward-motion, evening-light",
+   "w": 3840,
+   "h": 2160,
+   "duration": 41,
+   "thumb": "https://cdn.pixabay.com/video/2024/09/07/230248_large.jpg",
+   "page": "https://pixabay.com/videos/id-230248/"
+  },
+  {
+   "id": 12866,
+   "tags": "Dubrovnik, Croatia, Adriatic Sea, Coastal city, Sunset, Twilight, Timelapse, Harbor, Island, Coastline, Cityscape, Architecture, Illumination, House, Boat, Mountain, Evening, Sky, Cloud, Travel, Landscape",
+   "w": 3840,
+   "h": 2160,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_large.jpg",
+   "page": "https://pixabay.com/videos/id-12866/"
+  },
+  {
+   "id": 13441,
+   "tags": "Sissach, Sissacher Flue, Switzerland, snow, winter, village, valley, landscape, dawn, time-lapse, cloud, town light, house, road, traffic, blue hour, panorama, mountain, streetlight, morning",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_large.jpg",
+   "page": "https://pixabay.com/videos/id-13441/"
+  },
+  {
+   "id": 198888,
+   "tags": "real estate, property, home, key, handshake, contract, signing, agreement, sale, hello, transaction, business, office, document, pen, gavel, legal, buyer, seller, ownership, deal, laptop",
+   "w": 3840,
+   "h": 2160,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_large.jpg",
+   "page": "https://pixabay.com/videos/id-198888/"
+  },
+  {
+   "id": 67201,
+   "tags": "Lake Como, Varenna, Italy, alpine lake, lakeside village, aerial view, drone, mountain, waterfront, architecture, colorful house, harbor, boat, landscape, cypress, church tower, travel, panorama, Europe, mountain village",
+   "w": 3840,
+   "h": 2160,
+   "duration": 11,
+   "thumb": "https://cdn.pixabay.com/video/2021/03/07/67201-521635037_large.jpg",
+   "page": "https://pixabay.com/videos/id-67201/"
+  },
+  {
+   "id": 327388,
+   "tags": "snow, winter, village, mountain-village, gassho-zukuri, thatched-roof, traditional-house, Shirakawa-go, Japan, night, illumination, snow-covered, mountain, forest, winter-landscape, elevated-view, rural, heritage, architecture, snowy-forest",
+   "w": 3840,
+   "h": 2160,
+   "duration": 19,
+   "thumb": "https://cdn.pixabay.com/video/2026/01/13/327388_large.jpg",
+   "page": "https://pixabay.com/videos/id-327388/"
+  }
+ ],
+ "patio": [
+  {
+   "id": 43921,
+   "tags": "rain, rainfall, raindrop, water, splash, puddle, patio, tile, courtyard, house, garden, plant, downpour, storm, wet, runoff, low-angle, close-up, outdoor, tropical-plant",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2020/07/05/43921-437624370_large.jpg",
+   "page": "https://pixabay.com/videos/id-43921/"
+  },
+  {
+   "id": 94207,
+   "tags": "rooster, chicken, poultry, bird, feather, colorful, garden, backyard, patio, table, tablecloth, walking, domestic-animal, farm-animal, foliage, greenery, house, window, chair, outdoor",
+   "w": 3840,
+   "h": 2160,
+   "duration": 29,
+   "thumb": "https://cdn.pixabay.com/video/2021/11/01/94207-643067613_large.jpg",
+   "page": "https://pixabay.com/videos/id-94207/"
+  },
+  {
+   "id": 252259,
+   "tags": "Kefalonia, Greece, courtyard, abandoned, building, house, overgrown, shrub, tree, vegetation, stone-paving, patio, Mediterranean, architecture, exterior, empty, sunlight, shadow, camera-pan, stucco",
+   "w": 1080,
+   "h": 1920,
+   "duration": 22,
+   "thumb": "https://cdn.pixabay.com/video/2025/01/12/252259_large.jpg",
+   "page": "https://pixabay.com/videos/id-252259/"
+  },
+  {
+   "id": 213942,
+   "tags": "ocean, coast, sea, terrace, tree, red-flower, bench, railing, stone-wall, patio, paving, seafront, calm, sunny, blue-sky, coastal-view, camera-pan, garden, flower, outdoors",
+   "w": 3840,
+   "h": 2160,
+   "duration": 21,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/27/213942_large.jpg",
+   "page": "https://pixabay.com/videos/id-213942/"
+  },
+  {
+   "id": 214079,
+   "tags": "sea, ocean, terrace, viewpoint, railing, bench, palm tree, pine tree, coast, ocean view, blue water, sunny, tropical, garden, stone patio, coastal landscape, travel, relaxation, seaside, camera push-in",
+   "w": 3840,
+   "h": 2160,
+   "duration": 31,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/28/214079_large.jpg",
+   "page": "https://pixabay.com/videos/id-214079/"
+  },
+  {
+   "id": 214080,
+   "tags": "coastal-terrace, ocean-view, ocean, sea, coastline, balcony, railing, bench, stone-patio, palm-tree, pine-tree, garden, turquoise-water, blue-sky, tropical, sunshine, relaxation, tranquility, camera-movement, holiday",
+   "w": 3840,
+   "h": 2160,
+   "duration": 34,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/28/214080_large.jpg",
+   "page": "https://pixabay.com/videos/id-214080/"
+  },
+  {
+   "id": 128321,
+   "tags": "curtain, sheer-curtain, window, sunlight, breeze, movement, shadow, interior, home, patio-door, chair, houseplant, white, fabric, tranquility, summer, daylight, airy, natural-light, relaxation, shadow-play",
+   "w": 3840,
+   "h": 2025,
+   "duration": 11,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/18/128321-741195841_large.jpg",
+   "page": "https://pixabay.com/videos/id-128321/"
+  },
+  {
+   "id": 215424,
+   "tags": "manor house, house, aerial view, drone, historic building, architecture, park, garden, tree, lawn, pathway, courtyard, red roof, greenery, landscape, estate, urban, overhead, building, top-down",
+   "w": 3840,
+   "h": 2160,
+   "duration": 14,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/05/215424_large.jpg",
+   "page": "https://pixabay.com/videos/id-215424/"
+  },
+  {
+   "id": 9334,
+   "tags": "sparrow, house sparrow, sunflower, seed, foraging, feeding, bird, songbird, garden, wildlife, nature, close-up, foliage, yellow, green, flower, perch, beak, feather, summer",
+   "w": 3840,
+   "h": 2160,
+   "duration": 10,
+   "thumb": "https://cdn.pixabay.com/video/2017/05/26/9334-219173276_large.jpg",
+   "page": "https://pixabay.com/videos/id-9334/"
+  }
+ ]
+}
