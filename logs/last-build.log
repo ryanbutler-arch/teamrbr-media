@@ -1,5 +1,5 @@
-slide 0 video 'garden flowers wind': search failed: <HTTPError 403: 'Forbidden'>
-slide 1 video 'curtain window breeze': search failed: <HTTPError 403: 'Forbidden'>
-slide 2 video 'kitchen tap water': search failed: <HTTPError 403: 'Forbidden'>
-slide 3 video 'swimming pool water': search failed: <HTTPError 403: 'Forbidden'>
-built media/preview/landlord-files-ep1-real2.mp4
+slide 0 video 'garden flowers wind': pixabay clip 385226
+slide 1 video 'curtain window breeze': pixabay clip 276646
+slide 2 video 'kitchen tap water': pixabay clip 147074
+slide 3 video 'swimming pool water': pixabay clip 25907
+built media/preview/landlord-files-ep1-real3.mp4
