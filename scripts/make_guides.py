@@ -80,11 +80,50 @@ GUIDES = {
    ("Move out extra furniture.", "Fewer pieces make rooms feel larger.", "")])],
  "<b>Ready to find out what your home could sell for?</b> Book a free, no-obligation market analysis. I compare your home with recent sales and homes on the market around you. WhatsApp or call Ryan on 083 281 7918.",
  "Team RBR, Keller Williams Eden. Market analyses are free and carry no obligation to list."),
+"landlord-letting-checklist": page("Free landlord guide · Team RBR", "Letting your property in George: the landlord's checklist",
+ "Use this before you let your home in George or the Garden Route. Every gap you close now protects your rent and your property later.",
+ [("Before you advertise", [
+   ("Set the right rent.", "Price it against similar rentals in your area, not against what you hope to get. Overpriced homes stand empty, and every empty month costs you a month's rent.", "book a free rental market analysis."),
+   ("Make it rent-ready.", "Fix leaks, broken locks, blown bulbs and anything that does not work. Clean it properly and cut the garden.", "list what still needs doing and when."),
+   ("Get the paperwork together.", "Rates account, levy statement and conduct rules (estate or complex), every key, remote and access tag, and tell your insurer the home will be let.", "ask the body corporate or HOA what they need from a new tenant.")]),
+  ("Choosing the tenant", [
+   ("Check affordability.", "Ask for recent payslips and bank statements, and compare the rent to their income.", "do not sign until it adds up."),
+   ("Run a credit check, with consent.", "Get the applicant's written permission first, and keep their personal information safe.", ""),
+   ("Call the previous landlord.", "Ask how they paid and how they left the property.", "ask for another reference."),
+   ("Sign a written lease.", "Rent, deposit, escalation, who pays which utilities and maintenance, notice periods and house rules, all in writing.", "")]),
+  ("Protecting your income and your property", [
+   ("Hold the deposit in an interest-bearing account.", "The Rental Housing Act requires it, and the interest belongs to the tenant.", ""),
+   ("Inspect together, in and out.", "Walk through with the tenant before they move in and again when they move out. Record every defect in writing and in dated photos.", "you will struggle to claim for damage later."),
+   ("Have a plan for late rent and repairs.", "Decide who follows up arrears, who approves repairs and who the tenant calls when something breaks.", "this is where a managing agent earns their fee.")])],
+ "<b>Want to know what your property should rent for?</b> Book a free, no-obligation rental market analysis. I compare your home with similar rentals around you and show you the numbers. WhatsApp or call Ryan on 083 281 7918.",
+ "This checklist is general information, not legal advice. Team RBR, Keller Williams Eden."),
+"tenant-renting-guide": page("Free tenant guide · Team RBR", "Renting in George: what you need to apply",
+ "Good rentals in George go fast. Have everything on this list ready before you view, and you can apply the same day.",
+ [("Documents to have ready", [
+   ("Copy of your ID or passport.", "For every adult who will sign the lease.", ""),
+   ("Your last three payslips.", "Self-employed? Have recent bank statements and proof of regular income ready instead.", ""),
+   ("Your last three months' bank statements.", "They show the rent will be paid on time.", ""),
+   ("A reference from your current landlord or agent.", "A good payment record is the strongest thing on your application.", "a work reference helps."),
+   ("Permission for a credit check.", "You sign a consent form so your credit record can be checked.", "")]),
+  ("Know your budget", [
+   ("Keep the rent within reach.", "Many landlords look for rent of no more than about a third of your gross household income.", "look at a smaller home or a different area."),
+   ("Plan for the money upfront.", "Usually a deposit plus the first month's rent before you get the keys, and there may be an application or lease fee.", "ask what is due and when before you apply."),
+   ("Add the monthly extras.", "Water, electricity, internet, and whether the garden or pool service is included.", "ask before you sign.")]),
+  ("When you move in", [
+   ("Do the ingoing inspection together.", "Walk through with the landlord or agent and note every mark, crack and fault in writing and in dated photos.", "you could be charged for damage you did not cause."),
+   ("Read the lease before you sign.", "Check the rent, the escalation, the notice period and who fixes what.", "ask questions first, not after."),
+   ("Your deposit earns interest.", "It must be held in an interest-bearing account, and you may ask for proof of the interest.", "")])],
+ "<b>Looking for a rental in George?</b> WhatsApp Ryan on 083 281 7918 with your budget, the area you want and your move-in date, and we will let you know when something fits.",
+ "This guide is general information, not legal advice. Team RBR, Keller Williams Eden."),
 }
+import sys
+ONLY = sys.argv[1:]
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(); pg = await b.new_page()
+        exe = os.environ.get("RBR_CHROME")
+        b = await p.chromium.launch(executable_path=exe) if exe else await p.chromium.launch(); pg = await b.new_page()
         for name, doc in GUIDES.items():
+            if ONLY and name not in ONLY: continue
             await pg.set_content(doc); await pg.evaluate("document.fonts.ready")
             await pg.pdf(path=os.path.join(REPO, "guides", f"{name}.pdf"), format="A4", print_background=True)
             await pg.screenshot(path=f"/tmp/{name}.png", full_page=True)
