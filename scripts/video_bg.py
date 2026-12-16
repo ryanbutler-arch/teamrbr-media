@@ -21,9 +21,13 @@ USED = os.path.join(REPO, "brand", "backgrounds", "video-used.json")
 PEOPLE = ("people", "person", "woman", "women", "man", "men", "girl", "boy", "child", "kid", "baby",
           "family", "couple", "lady", "face", "portrait", "crowd", "human", "model", "selfie")
 MAX_UP = 1.05
-GOOD = ("house", "home", "garden", "interior", "room", "kitchen", "living", "villa", "residential", "pool", "patio")
+GOOD = ("house", "home", "garden", "interior", "room", "living", "villa", "residential", "pool", "patio",
+        "apartment", "architecture", "property", "bedroom", "bathroom", "lounge", "backyard", "estate", "cottage")
 BAD = ("ruin", "abandoned", "old", "rust", "decay", "cemetery", "war", "fire", "snow", "winter", "night club",
-       "church", "castle", "temple", "logo", "text", "animation", "3d", "render", "cartoon")
+       "church", "castle", "temple", "logo", "text", "animation", "3d", "render", "cartoon",
+       "meat", "food", "cooking", "cook", "bacon", "steak", "fish", "chicken", "pork", "beef", "meal", "dish",
+       "vegetables", "fruit", "bread", "cake", "restaurant", "dinner", "breakfast", "lunch", "eating", "chef",
+       "insect", "bee", "spider", "snake", "dog", "cat", "bird", "animal", "car", "traffic", "city", "skyscraper")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 KEEP_USED = 150
 
@@ -77,6 +81,8 @@ def fetch(query, seed_text, dest_dir, used_now=None):
         tagwords = set(tags.replace(",", " ").split())
         if any((b in tags) if " " in b else (b in tagwords) for b in BAD):
             continue
+        if not any(g in tagwords for g in GOOD) and not any(w in tagwords for w in ("flowers", "flower", "water", "fountain", "curtain", "window", "trees", "sunset", "clouds")):
+            continue  # must clearly be a home, room, garden or a calm home detail
         words = [w for w in query.lower().split() if len(w) > 2]
         match = sum(1 for w in words if w in tagwords) + sum(1 for g in GOOD if g in tagwords) * 0.5
         for size in ("large", "medium"):
