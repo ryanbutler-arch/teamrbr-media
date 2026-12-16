@@ -1,0 +1,12 @@
+{
+ "out": "media/2026-12-16/carousel",
+ "type": "carousel",
+ "slides": [
+  {"kicker": "Buying in George", "headline": "The price isn't the full bill", "body": "The once-off costs many buyers forget to budget for. Save this before you make an offer.", "bg": "brand/backgrounds/library/hq-ai-2-exterior-1.jpg"},
+  {"kicker": "1 of 4", "headline": "Transfer duty", "body": "A tax paid to SARS when the home moves into your name. Lower-priced homes can be exempt, so ask what applies to yours.", "bg": "brand/backgrounds/library/hq-photo-living-1.jpg"},
+  {"kicker": "2 of 4", "headline": "Transfer attorney fees", "body": "The conveyancer registers the home in your name. Their fees and the Deeds Office fees come on top of the price.", "bg": "brand/backgrounds/library/hq-20261109-dining-1.jpg"},
+  {"kicker": "3 of 4", "headline": "Bond costs", "body": "Taking a home loan? Budget for the bond registration attorney and the bank's initiation fee as well.", "bg": "brand/backgrounds/library/hq-ai-2-kitchen-1.jpg"},
+  {"kicker": "4 of 4", "headline": "Moving in", "body": "Removals, opening your water and electricity account, and a few small fixes in the first month. It adds up.", "bg": "brand/backgrounds/library/hq-ai-6-entrance-2.jpg"},
+  {"kicker": "Free guide", "headline": "Know the full cost first", "body": "My free guide: Buying in George, the costs on top of the price. Once-off and monthly.", "cta": "DM me 'COSTS'", "bg": "brand/backgrounds/library/hq-ai-1-dusk-1.jpg"}
+ ]
+}
