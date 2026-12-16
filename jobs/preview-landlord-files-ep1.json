@@ -1,0 +1,23 @@
+{
+ "out": "media/preview/landlord-files-ep1.mp4",
+ "type": "reel",
+ "slides": [
+  {"kicker": "The Landlord Files · Ep. 1", "headline": "Skip this, lose your claim",
+   "body": "Own a rental in George? Watch this.",
+   "say": "Own a rental in George? Skip this one step, and you could struggle to claim for damage when your tenant moves out.",
+   "bg": "tag:exterior"},
+  {"kicker": "Before move-in day", "headline": "Walk it together",
+   "body": "Do the ingoing inspection with your tenant, not alone.",
+   "say": "Before your tenant moves in, walk through the property together.",
+   "bg": "tag:living"},
+  {"kicker": "Every room", "headline": "Write it. Photograph it.",
+   "body": "Every mark, crack and fault, in writing and in dated photos.",
+   "say": "Write down every mark, crack and fault, and take dated photos. Then do it again when they move out.",
+   "bg": "tag:kitchen"},
+  {"kicker": "Team RBR", "headline": "Get my landlord checklist",
+   "body": "Plus a free rental market analysis. Next episode: choosing between two good tenants.",
+   "cta": "Comment LANDLORD",
+   "say": "Want my full landlord checklist? Comment landlord and I'll send it to you. Next episode, choosing between two good tenants.",
+   "bg": "tag:dusk"}
+ ]
+}
