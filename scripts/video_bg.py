@@ -14,13 +14,14 @@ Quality gate (Ryan rejects soft pictures): a clip is used only if a 9:16 crop of
 1080x1920 with at most 5% upscaling, i.e. 4K landscape (2160 tall) or vertical 1080x1920+.
 Clips used recently are remembered in brand/backgrounds/video-used.json so they don't repeat.
 """
-import hashlib, json, os, subprocess, urllib.parse, urllib.request
+import hashlib, json, os, subprocess, urllib.error, urllib.parse, urllib.request
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USED = os.path.join(REPO, "brand", "backgrounds", "video-used.json")
 PEOPLE = ("people", "person", "woman", "women", "man", "men", "girl", "boy", "child", "kid", "baby",
           "family", "couple", "lady", "face", "portrait", "crowd", "human", "model", "selfie")
 MAX_UP = 1.05
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 KEEP_USED = 150
 
 
@@ -55,8 +56,12 @@ def fetch(query, seed_text, dest_dir, used_now=None):
     used = set(_load_used()) | set(used_now or [])
     url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
         {"key": key, "q": query[:100], "video_type": "film", "safesearch": "true", "per_page": 60, "order": "popular"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     try:
-        data = json.load(urllib.request.urlopen(url, timeout=30))
+        data = json.load(urllib.request.urlopen(req, timeout=30))
+    except urllib.error.HTTPError as e:
+        body = e.read()[:160].decode("utf-8", "replace")
+        return None, f"search failed: HTTP {e.code} {body}"
     except Exception as e:
         return None, f"search failed: {e!r}"[:200]
     cands = []
@@ -76,7 +81,7 @@ def fetch(query, seed_text, dest_dir, used_now=None):
     cid, curl = cands[seed % min(len(cands), 12)]  # stay among the most popular dozen
     path = os.path.join(dest_dir, f"clip-{cid}.mp4")
     try:
-        req = urllib.request.Request(curl, headers={"User-Agent": "teamrbr-media/1.0"})
+        req = urllib.request.Request(curl, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     except Exception as e:
