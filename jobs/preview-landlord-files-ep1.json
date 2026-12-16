@@ -1,23 +1,39 @@
 {
- "out": "media/preview/landlord-files-ep1.mp4",
+ "out": "media/preview/landlord-files-ep1-real.mp4",
  "type": "reel",
  "slides": [
-  {"kicker": "The Landlord Files · Ep. 1", "headline": "Skip this, lose your claim",
+  {
+   "kicker": "The Landlord Files · Ep. 1",
+   "headline": "Skip this, lose your claim",
    "body": "Own a rental in George? Watch this.",
    "say": "Own a rental in George? Skip this step, and claiming for damage gets hard.",
-   "bg": "tag:exterior"},
-  {"kicker": "Move-in and move-out", "headline": "Inspect it together",
+   "bg": "tag:exterior",
+   "video": "garden flowers wind"
+  },
+  {
+   "kicker": "Move-in and move-out",
+   "headline": "Inspect it together",
    "body": "Walk through with your tenant at the start and the end of the lease.",
    "say": "Walk through with your tenant when they move in, and again when they move out.",
-   "bg": "tag:living"},
-  {"kicker": "How we do it", "headline": "Every room on RedRabbit",
+   "bg": "tag:living",
+   "video": "curtain window breeze"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Every room on RedRabbit",
    "body": "Dated photos of every mark and crack, and a report that compares move-in with move-out.",
    "say": "We capture every room on the RedRabbit app, with dated photos, and compare the two reports.",
-   "bg": "tag:kitchen"},
-  {"kicker": "Team RBR", "headline": "Get my landlord checklist",
+   "bg": "tag:kitchen",
+   "video": "kitchen tap water"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my landlord checklist",
    "body": "Plus a free rental market analysis. Next episode: choosing between two good tenants.",
    "cta": "Comment LANDLORD",
    "say": "Want my landlord checklist? Comment landlord and I'll send it.",
-   "bg": "tag:dusk"}
+   "bg": "tag:dusk",
+   "video": "swimming pool water"
+  }
  ]
 }
