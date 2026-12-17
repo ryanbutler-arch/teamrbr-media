@@ -1,0 +1,39 @@
+{
+ "out": "media/2026-12-17/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "The Landlord Files · Ep. 1",
+   "headline": "The scuff on the wall.",
+   "body": "George landlords: was it there at move-in?",
+   "say": "The scuff on the passage wall. Was it there at move-in? Without proof, claiming for it gets hard.",
+   "bg": "tag:living",
+   "video": "lib:interior"
+  },
+  {
+   "kicker": "Move-in and move-out",
+   "headline": "Inspect it together",
+   "body": "Walk through with your tenant at the start and the end of the lease.",
+   "say": "So walk through with your tenant at move-in, and again at move-out.",
+   "bg": "tag:interior",
+   "video": "lib:living"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Every room on RedRabbit",
+   "body": "Dated photos room by room, and the move-in and move-out reports compared.",
+   "say": "We capture every room on RedRabbit with dated photos.",
+   "bg": "tag:kitchen",
+   "video": "lib:window"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my landlord checklist",
+   "body": "Plus a free rental market analysis. Next episode: the burst geyser at 10pm.",
+   "cta": "Comment LANDLORD",
+   "say": "Comment landlord and I'll send you my checklist. Or tap the link in my bio.",
+   "bg": "tag:dusk",
+   "video": "lib:garden"
+  }
+ ]
+}
