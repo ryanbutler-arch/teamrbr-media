@@ -1,0 +1,39 @@
+{
+ "out": "media/2026-12-18/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "POV · Selling your home",
+   "headline": "The peeling front door.",
+   "body": "A buyer pulls up outside your George home.",
+   "say": "The peeling front door. Picture a buyer pulling up outside your George home.",
+   "bg": "tag:entrance",
+   "video": "lib:exterior"
+  },
+  {
+   "kicker": "First impressions",
+   "headline": "They decide at the gate",
+   "body": "Faded door, overgrown path, dead bulb. Buyers notice before they step inside.",
+   "say": "They've started deciding before they're even inside.",
+   "bg": "tag:exterior",
+   "video": "lib:garden"
+  },
+  {
+   "kicker": "Fix it this weekend",
+   "headline": "Paint. Trim. Swap.",
+   "body": "Paint the door, trim the path, replace the bulb.",
+   "say": "So paint the door, trim the path, and swap that bulb.",
+   "bg": "tag:garden",
+   "video": "lib:flowers"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my seller checklist",
+   "body": "Plus a free market analysis of your home.",
+   "cta": "Comment MARKET",
+   "say": "Comment market and I'll send you my checklist. Or tap the link in my bio.",
+   "bg": "tag:dusk",
+   "video": "lib:patio"
+  }
+ ]
+}
