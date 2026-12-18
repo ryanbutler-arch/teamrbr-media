@@ -8,7 +8,7 @@
    "body": "A buyer pulls up outside your George home.",
    "say": "The peeling front door. Picture a buyer pulling up outside your George home.",
    "bg": "tag:entrance",
-   "video": "lib:exterior"
+   "video": "lib:trees"
   },
   {
    "kicker": "First impressions",
