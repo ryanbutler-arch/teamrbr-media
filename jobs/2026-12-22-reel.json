@@ -1,0 +1,39 @@
+{
+ "out": "media/2026-12-22/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "The Landlord Files · Ep. 2",
+   "headline": "Burst geyser at 10pm.",
+   "body": "POV: your George tenant is on the phone.",
+   "say": "Burst geyser, ten at night. Your George tenant is on the phone.",
+   "bg": "tag:bathroom",
+   "video": "lib:water"
+  },
+  {
+   "kicker": "Who handles it?",
+   "headline": "Not you. Not at 10pm.",
+   "body": "The tenant reports it. We arrange the plumber.",
+   "say": "Who handles it? With us, the tenant reports it and we arrange the plumber.",
+   "bg": "tag:interior",
+   "video": "lib:interior"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Logged on RedRabbit",
+   "body": "Every repair is logged on the RedRabbit app, for your records.",
+   "say": "Then it's logged on RedRabbit, for your records.",
+   "bg": "tag:living",
+   "video": "lib:window"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my letting checklist",
+   "body": "Plus a free rental market analysis. Next episode: the shoebox of receipts.",
+   "cta": "Comment LANDLORD",
+   "say": "Comment landlord and I'll send you my checklist. Or tap the link in my bio.",
+   "bg": "tag:dusk",
+   "video": "lib:sunset"
+  }
+ ]
+}
