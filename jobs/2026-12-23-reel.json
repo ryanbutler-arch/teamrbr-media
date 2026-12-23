@@ -1,0 +1,39 @@
+{
+ "out": "media/2026-12-23/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "Renting in George · Ep. 1",
+   "headline": "The payslip folder.",
+   "body": "Have it ready before you view a rental in George.",
+   "say": "The payslip folder. Have it ready before you view a rental in George.",
+   "bg": "tag:living",
+   "video": "lib:living"
+  },
+  {
+   "kicker": "What goes in it",
+   "headline": "Payslips, statements, ID",
+   "body": "Your latest payslips, recent bank statements and a copy of your ID.",
+   "say": "Inside: your latest payslips, recent bank statements and your ID.",
+   "bg": "tag:interior",
+   "video": "lib:window"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "A TPN credit check",
+   "body": "With your written consent, we run a TPN credit check.",
+   "say": "Then, with your written consent, we run a TPN credit check.",
+   "bg": "tag:bedroom",
+   "video": "lib:cosy"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my renting guide",
+   "body": "Send your budget, area and move-in date. Next episode: someone else applied first.",
+   "cta": "Comment RENT",
+   "say": "Comment rent and I'll send you my guide. Or tap the link in my bio.",
+   "bg": "tag:exterior",
+   "video": "lib:patio"
+  }
+ ]
+}
