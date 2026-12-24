@@ -1,0 +1,39 @@
+{
+ "out": "media/2026-12-24/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "The Landlord Files · Ep. 3",
+   "headline": "The shoebox of receipts.",
+   "body": "Is that how you track your George rental?",
+   "say": "The shoebox of receipts. Is that how you track your George rental?",
+   "bg": "tag:living",
+   "video": "lib:cosy"
+  },
+  {
+   "kicker": "Step one",
+   "headline": "Your rental is a business",
+   "body": "Keep rent, arrears and repairs in one record, not a shoebox.",
+   "say": "Your rental is a business. Step one: rent, arrears and repairs in one record.",
+   "bg": "tag:exterior",
+   "video": "lib:suburb"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Tracked on WeconnectU",
+   "body": "We track rent, arrears and your records on WeconnectU.",
+   "say": "We track rent, arrears and your records on WeconnectU.",
+   "bg": "tag:interior",
+   "video": "lib:curtain"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my letting checklist",
+   "body": "Plus a free rental market analysis. Next episode: the missing gate remote.",
+   "cta": "Comment LANDLORD",
+   "say": "Comment landlord and I'll send you my checklist. Or tap the link in my bio.",
+   "bg": "tag:dusk",
+   "video": "lib:pool"
+  }
+ ]
+}
