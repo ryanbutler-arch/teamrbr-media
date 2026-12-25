@@ -1,0 +1,39 @@
+{
+ "out": "media/2026-12-25/reel.mp4",
+ "type": "reel",
+ "slides": [
+  {
+   "kicker": "Buying in George",
+   "headline": "The fresh paint patch.",
+   "body": "One bright square on an old ceiling.",
+   "say": "The fresh paint patch. One bright square on an old ceiling.",
+   "bg": "tag:interior",
+   "video": "lib:interior"
+  },
+  {
+   "kicker": "At the viewing",
+   "headline": "Ask what was fixed",
+   "body": "Fresh paint can cover an old leak. Ask what happened there, and when.",
+   "say": "Ask what was fixed there, and when. Fresh paint can cover an old leak.",
+   "bg": "tag:living",
+   "video": "lib:living"
+  },
+  {
+   "kicker": "Then check",
+   "headline": "Look above it",
+   "body": "The roof, the gutters and the room upstairs.",
+   "say": "Then look above it: the roof, gutters, the room upstairs.",
+   "bg": "tag:exterior",
+   "video": "lib:rain"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my viewing checklist",
+   "body": "Take it to every viewing in George.",
+   "cta": "Comment CHECK",
+   "say": "Comment check and I'll send you my checklist. Or tap the link in my bio.",
+   "bg": "tag:dusk",
+   "video": "lib:sunset"
+  }
+ ]
+}
