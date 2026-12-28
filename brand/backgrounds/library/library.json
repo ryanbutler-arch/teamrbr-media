@@ -588,5 +588,44 @@
    1088,
    1920
   ]
+ },
+ {
+  "file": "hq-20261228-bedroom-1.jpg",
+  "tags": [
+   "bedroom",
+   "interior"
+  ],
+  "license": "AI generated (FLUX.1-schnell)",
+  "ai": true,
+  "size": [
+   1088,
+   1920
+  ]
+ },
+ {
+  "file": "hq-20261228-entrance-1.jpg",
+  "tags": [
+   "entrance",
+   "exterior"
+  ],
+  "license": "AI generated (FLUX.1-schnell)",
+  "ai": true,
+  "size": [
+   1088,
+   1920
+  ]
+ },
+ {
+  "file": "hq-20261228-living-1.jpg",
+  "tags": [
+   "living",
+   "interior"
+  ],
+  "license": "AI generated (FLUX.1-schnell)",
+  "ai": true,
+  "size": [
+   1088,
+   1920
+  ]
  }
 ]
