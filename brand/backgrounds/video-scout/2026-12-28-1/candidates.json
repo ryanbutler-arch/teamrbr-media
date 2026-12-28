@@ -1,0 +1,334 @@
+{
+ "bedroom": [
+  {
+   "id": 236256,
+   "tags": "coffee, cup, saucer, pastry, breakfast, bed, blanket, pillow, eyeglasses, jar, autumn-leaf, cozy, morning, hot-beverage, still-life, home, comfort, linen, soft-light, relaxation",
+   "w": 1080,
+   "h": 1920,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/13/236256_large.jpg",
+   "page": "https://pixabay.com/videos/id-236256/"
+  },
+  {
+   "id": 224421,
+   "tags": "alarm clock, analog, red, clock, time, clock hand, minute hand, wake-up, bedside, bed, pillow, bedroom, sleep, morning, night, retro, vintage, close-up, dark, bell, rest, time passing",
+   "w": 3840,
+   "h": 2160,
+   "duration": 59,
+   "thumb": "https://cdn.pixabay.com/video/2024/08/02/224421_large.jpg",
+   "page": "https://pixabay.com/videos/id-224421/"
+  },
+  {
+   "id": 127621,
+   "tags": "cat, domestic cat, tabby, long-haired, sleeping, resting, bed, bedroom, pet, feline, mammal, fluffy, white fur, animal, brown fur, relaxation, indoors, cozy, close-up, soft lighting, floor lamp",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/11/127621-739144659_large.jpg",
+   "page": "https://pixabay.com/videos/id-127621/"
+  },
+  {
+   "id": 127602,
+   "tags": "abandoned, nursery, crib, cot, hospital, orphanage, interior, decay, desolation, Chernobyl, Pripyat, Ukraine, radiation, exclusion-zone, post-apocalyptic, Soviet, window, foliage, nature, eerie, empty, rust, abandoned-building",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/11/127602-739144637_large.jpg",
+   "page": "https://pixabay.com/videos/id-127602/"
+  },
+  {
+   "id": 138497,
+   "tags": "corridor, staircase, covered walkway, interior, abandoned building, concrete, dim light, shadow, empty, eerie, horror, architecture, passage, bench, tile floor, ceiling light, slow tracking shot, urban, deserted, suspense",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/10/138497-769724704_large.jpg",
+   "page": "https://pixabay.com/videos/id-138497/"
+  },
+  {
+   "id": 223547,
+   "tags": "cherry cake, cherry, dessert, pastry, fruit, food, fork, hand, cherry sauce, jam, plate, bowl, linen, blossom, flower, spring, red, flat lay, overhead, food photography, homemade, sweet, serving",
+   "w": 1080,
+   "h": 1920,
+   "duration": 22,
+   "thumb": "https://cdn.pixabay.com/video/2024/07/28/223547_large.jpg",
+   "page": "https://pixabay.com/videos/id-223547/"
+  },
+  {
+   "id": 128638,
+   "tags": "rapids, waterfall, mountain stream, bach, torrent, stream bed, wild water, spray",
+   "w": 3840,
+   "h": 2160,
+   "duration": 16,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/21/128638-741747819_large.jpg",
+   "page": "https://pixabay.com/videos/id-128638/"
+  },
+  {
+   "id": 202749,
+   "tags": "soccer field, football, aerial view, drone, top-down, sport, training, player, goal, grass, green, outdoor, Netherlands, Drenthe, Hoogeveen, soccer pitch, center circle, penalty area, white line, sports ground, empty field, geometric pattern, recreation",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_large.jpg",
+   "page": "https://pixabay.com/videos/id-202749/"
+  },
+  {
+   "id": 135141,
+   "tags": "hotel room, interior, bedroom, bed, accommodation, travel, vacation, hospitality, furniture, armchair, coffee table, lamp, window, curtain, daylight, wall art, pillow, modern, cozy, interior view, camera movement",
+   "w": 3840,
+   "h": 2160,
+   "duration": 8,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/16/135141-761273478_large.jpg",
+   "page": "https://pixabay.com/videos/id-135141/"
+  }
+ ],
+ "bathroom": [
+  {
+   "id": 127602,
+   "tags": "abandoned, nursery, crib, cot, hospital, orphanage, interior, decay, desolation, Chernobyl, Pripyat, Ukraine, radiation, exclusion-zone, post-apocalyptic, Soviet, window, foliage, nature, eerie, empty, rust, abandoned-building",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/11/127602-739144637_large.jpg",
+   "page": "https://pixabay.com/videos/id-127602/"
+  },
+  {
+   "id": 138497,
+   "tags": "corridor, staircase, covered walkway, interior, abandoned building, concrete, dim light, shadow, empty, eerie, horror, architecture, passage, bench, tile floor, ceiling light, slow tracking shot, urban, deserted, suspense",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/10/138497-769724704_large.jpg",
+   "page": "https://pixabay.com/videos/id-138497/"
+  },
+  {
+   "id": 34818,
+   "tags": "washing, hands, coronavirus, soap, hygiene, corona, wash, protection, covid-19, faucet, water, clean, bathroom, cleaning, hand, prevention",
+   "w": 3840,
+   "h": 2160,
+   "duration": 25,
+   "thumb": "https://cdn.pixabay.com/video/2020/04/02/34818-403432727_large.jpg",
+   "page": "https://pixabay.com/videos/id-34818/"
+  },
+  {
+   "id": 202749,
+   "tags": "soccer field, football, aerial view, drone, top-down, sport, training, player, goal, grass, green, outdoor, Netherlands, Drenthe, Hoogeveen, soccer pitch, center circle, penalty area, white line, sports ground, empty field, geometric pattern, recreation",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_large.jpg",
+   "page": "https://pixabay.com/videos/id-202749/"
+  },
+  {
+   "id": 51807,
+   "tags": "handwashing, hand, hygiene, soap, water, faucet, sink, bathroom, washing, rinsing, cleanliness, sanitation, personal-care, running-water, basin, chrome, routine, health, prevention, blue",
+   "w": 4096,
+   "h": 2160,
+   "duration": 51,
+   "thumb": "https://cdn.pixabay.com/video/2020/10/08/51807-466305685_large.jpg",
+   "page": "https://pixabay.com/videos/id-51807/"
+  },
+  {
+   "id": 136086,
+   "tags": "faucet, tap, water, stream, flow, running, close-up, metal, chrome, sink, plumbing, droplet, liquid, reflection, macro, shallow-focus, warm-light, bathroom, water-supply, household",
+   "w": 3840,
+   "h": 2160,
+   "duration": 12,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/22/136086-764371397_large.jpg",
+   "page": "https://pixabay.com/videos/id-136086/"
+  },
+  {
+   "id": 138498,
+   "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+   "w": 3840,
+   "h": 2160,
+   "duration": 28,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/10/138498-769724707_large.jpg",
+   "page": "https://pixabay.com/videos/id-138498/"
+  },
+  {
+   "id": 63970,
+   "tags": "snowfall, winter, night, city-street, pedestrian-street, shop, storefront, streetlight, decorative-light, tree, cobblestone, wet-pavement, reflection, pedestrian, walking, quiet, urban, city-center, forward-motion, evening",
+   "w": 3840,
+   "h": 2160,
+   "duration": 31,
+   "thumb": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_large.jpg",
+   "page": "https://pixabay.com/videos/id-63970/"
+  },
+  {
+   "id": 138501,
+   "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+   "w": 3840,
+   "h": 2160,
+   "duration": 16,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/10/138501-769724721_large.jpg",
+   "page": "https://pixabay.com/videos/id-138501/"
+  }
+ ],
+ "kitchen": [
+  {
+   "id": 240531,
+   "tags": "bacon, pork belly, frying pan, cooking, frying, sizzling, close-up, raw meat, fat, grease, heat, breakfast, food, kitchen, strip, time-lapse, pink, white, protein, skillet",
+   "w": 3840,
+   "h": 2160,
+   "duration": 7,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_large.jpg",
+   "page": "https://pixabay.com/videos/id-240531/"
+  },
+  {
+   "id": 46989,
+   "tags": "coffee, hot-drink, coffee-cup, enjoyment, beverage, coffee-enjoyment, caffeine, motivation, coffee-break, espresso, drink, machine, coffee-machine, brewing, aromatic, cafe, liquid, steaming, refreshment, kitchen-appliance",
+   "w": 3840,
+   "h": 2160,
+   "duration": 35,
+   "thumb": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_large.jpg",
+   "page": "https://pixabay.com/videos/id-46989/"
+  },
+  {
+   "id": 127602,
+   "tags": "abandoned, nursery, crib, cot, hospital, orphanage, interior, decay, desolation, Chernobyl, Pripyat, Ukraine, radiation, exclusion-zone, post-apocalyptic, Soviet, window, foliage, nature, eerie, empty, rust, abandoned-building",
+   "w": 3840,
+   "h": 2160,
+   "duration": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/11/127602-739144637_large.jpg",
+   "page": "https://pixabay.com/videos/id-127602/"
+  },
+  {
+   "id": 138497,
+   "tags": "corridor, staircase, covered walkway, interior, abandoned building, concrete, dim light, shadow, empty, eerie, horror, architecture, passage, bench, tile floor, ceiling light, slow tracking shot, urban, deserted, suspense",
+   "w": 3840,
+   "h": 2160,
+   "duration": 17,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/10/138497-769724704_large.jpg",
+   "page": "https://pixabay.com/videos/id-138497/"
+  },
+  {
+   "id": 143420,
+   "tags": "pan, food, cook, preparation, spices, ingredients, kitchen, stove",
+   "w": 3840,
+   "h": 2160,
+   "duration": 27,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/18/143420-782373959_large.jpg",
+   "page": "https://pixabay.com/videos/id-143420/"
+  },
+  {
+   "id": 227134,
+   "tags": "seafood, shrimp, wok, cook, cooking, chef, stir-fry, flame, gas-stove, restaurant-kitchen, steam, frying, ladle, food-preparation, hot, fire, stove, kitchen, pan, cuisine, flame-cooking",
+   "w": 3840,
+   "h": 2160,
+   "duration": 12,
+   "thumb": "https://cdn.pixabay.com/video/2024/08/18/227134_large.jpg",
+   "page": "https://pixabay.com/videos/id-227134/"
+  },
+  {
+   "id": 202749,
+   "tags": "soccer field, football, aerial view, drone, top-down, sport, training, player, goal, grass, green, outdoor, Netherlands, Drenthe, Hoogeveen, soccer pitch, center circle, penalty area, white line, sports ground, empty field, geometric pattern, recreation",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_large.jpg",
+   "page": "https://pixabay.com/videos/id-202749/"
+  },
+  {
+   "id": 75534,
+   "tags": "stove, gas, flame, heat, hot, kitchen",
+   "w": 3840,
+   "h": 2160,
+   "duration": 40,
+   "thumb": "https://cdn.pixabay.com/video/2021/05/27/75534-556022322_large.jpg",
+   "page": "https://pixabay.com/videos/id-75534/"
+  },
+  {
+   "id": 75530,
+   "tags": "coffee, coffee maker, espresso, caffeine, kitchen, fire, hot, stove",
+   "w": 3840,
+   "h": 2160,
+   "duration": 30,
+   "thumb": "https://cdn.pixabay.com/video/2021/05/27/75530-556022310_large.jpg",
+   "page": "https://pixabay.com/videos/id-75530/"
+  }
+ ],
+ "pool": [
+  {
+   "id": 25640,
+   "tags": "swimming pool, swimmer, backstroke, swimming, resort, hotel, cabana, thatched-roof, poolside, water, relaxation, vacation, tourism, luxury, tropical, garden, bougainvillea, pool ladder, blue water, summer",
+   "w": 3840,
+   "h": 2160,
+   "duration": 31,
+   "thumb": "https://cdn.pixabay.com/video/2019/07/30/25640-351374271_large.jpg",
+   "page": "https://pixabay.com/videos/id-25640/"
+  },
+  {
+   "id": 122523,
+   "tags": "swimming pool, resort, reflection, water, blue, palm tree, sun umbrella, pool chair, poolside, luxury, vacation, travel, tropical, outdoor, tranquil, still water, garden, sunny, daylight, symmetry, white, empty",
+   "w": 3840,
+   "h": 2160,
+   "duration": 60,
+   "thumb": "https://cdn.pixabay.com/video/2022/06/29/122523-725513267_large.jpg",
+   "page": "https://pixabay.com/videos/id-122523/"
+  },
+  {
+   "id": 373499,
+   "tags": "waterfall, rocks, landscape, nature, flowing, swimming, pool, water, scenery, picturesque, victoria, australia, ladies, bath, mount, buffalo, oasis, forest, tranquil, natural",
+   "w": 1080,
+   "h": 1920,
+   "duration": 6,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/30/373499_large.jpg",
+   "page": "https://pixabay.com/videos/id-373499/"
+  },
+  {
+   "id": 25907,
+   "tags": "swimming pool, hotel, resort, vacation, relaxation, sun lounger, hanging chair, outdoor, greenery, forest, glass fence, pool ladder, water, turquoise, summer, sunny, luxury, travel, leisure, empty, peaceful",
+   "w": 3840,
+   "h": 2160,
+   "duration": 31,
+   "thumb": "https://cdn.pixabay.com/video/2019/08/10/25907-354651355_large.jpg",
+   "page": "https://pixabay.com/videos/id-25907/"
+  },
+  {
+   "id": 123075,
+   "tags": "resort, swimming pool, hotel, palm tree, sun lounger, parasol, tropical, vacation, relaxation, luxury, water, reflection, blue, garden, outdoor, summer, tranquil, poolside, travel, landscape",
+   "w": 3840,
+   "h": 2160,
+   "duration": 60,
+   "thumb": "https://cdn.pixabay.com/video/2022/07/04/123075-726838226_large.jpg",
+   "page": "https://pixabay.com/videos/id-123075/"
+  },
+  {
+   "id": 202392,
+   "tags": "swimming pool, resort, hotel, aerial view, drone, turquoise water, swimmer, sun lounger, thatched umbrella, tropical, vacation, tourism, Caribbean, Dominican Republic, building, poolside, leisure, summer, overhead view, pool water",
+   "w": 3840,
+   "h": 2160,
+   "duration": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/29/202392-918066367_large.jpg",
+   "page": "https://pixabay.com/videos/id-202392/"
+  },
+  {
+   "id": 237279,
+   "tags": "Algarve, Portugal, coastline, cliff, limestone, rock, ocean, sea, wave, aerial-view, drone, coastal-landscape, resort, hotel, villa, swimming-pool, greenery, sunlight, turquoise-water, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 23,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/20/237279_large.jpg",
+   "page": "https://pixabay.com/videos/id-237279/"
+  },
+  {
+   "id": 84949,
+   "tags": "water, water-surface, ripple, wave, swimming-pool, turquoise, aqua, blue, reflection, texture, shimmer, light, liquid, movement, calm, pattern, pool-water, fluid, close-up, nature",
+   "w": 3840,
+   "h": 2160,
+   "duration": 18,
+   "thumb": "https://cdn.pixabay.com/video/2021/08/13/84949-587646728_large.jpg",
+   "page": "https://pixabay.com/videos/id-84949/"
+  },
+  {
+   "id": 123074,
+   "tags": "swimming pool, water, reflection, ripple, tile, mosaic, abstract, color, blue, orange, artwork, painting, light, movement, surface, pattern, tranquility, distortion, turquoise, indoor, abstract art, pool water",
+   "w": 3840,
+   "h": 2160,
+   "duration": 60,
+   "thumb": "https://cdn.pixabay.com/video/2022/07/04/123074-726838220_large.jpg",
+   "page": "https://pixabay.com/videos/id-123074/"
+  }
+ ]
+}
