@@ -4,7 +4,7 @@ Job JSON (jobs/<name>.json):
 {
   "out": "media/2026-10-23/reel.mp4",
   "type": "reel",                 # or "story" (out should end .jpg)
-  "voice": "host",                # optional: host (default) | storyteller | presenter (scripts/voice.py)
+  "voice": "storyteller",         # optional: storyteller (default) | host | presenter (scripts/voice.py)
   "pace": 1.0,                    # optional: 0.95 calmer, 1.05 livelier
   "slides": [
     {"kicker": "Buyer tip", "headline": "Viewing a house this weekend?",
@@ -84,7 +84,7 @@ def build(job_path):
         from PIL import Image
         Image.open(pngs[0]).convert("RGB").save(out, quality=90)
         return out
-    voice = job.get("voice", "host")
+    voice = job.get("voice", "storyteller")
     segs, used_clips = [], []
     for i, (png, s, (ov, bg)) in enumerate(zip(pngs, job["slides"], layers)):
         say = s.get("say") or " ".join(x for x in (s.get("headline"), s.get("body")) if x)

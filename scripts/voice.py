@@ -1,8 +1,8 @@
 """Natural voice-over for the Reels (Kokoro-82M, Apache-2.0 licence; runs on the GitHub runner's CPU).
 
 Presets (job key "voice"):
-  "host"          default: warm, upbeat British-English male, closest to a South African ear
-  "storyteller"   more expressive British-English male
+  "host"          warm, upbeat British-English male, closest to a South African ear
+  "storyteller"   DEFAULT (chosen by Ryan, 28 Dec 2026): deeper, expressive British-English male
   "presenter"     energetic American-English male
 Optional job key "pace" (default 1.0; 0.95 = calmer, 1.05 = livelier).
 Local names and terms are respelled phonetically in SAY_AS so they are pronounced correctly.
@@ -69,11 +69,11 @@ def phonemes(text, lang):
     return re.sub(r"\s+([,.!?;:])", r"\1", s)
 
 
-def speak(text, path, voice="host", pace=1.0):
+def speak(text, path, voice="storyteller", pace=1.0):
     """Write a finished voice-over WAV/MP3 to `path`."""
     import soundfile as sf
     k = _load()
-    mix, lang, speed = PRESETS.get(voice, PRESETS["host"])
+    mix, lang, speed = PRESETS.get(voice, PRESETS["storyteller"])
     style = sum(k.get_voice_style(v) * w for v, w in mix.items())
     a, sr = k.create(phonemes(text, lang), voice=style, speed=speed * float(pace), lang=lang, is_phonemes=True)
     raw = path + ".raw.wav"
