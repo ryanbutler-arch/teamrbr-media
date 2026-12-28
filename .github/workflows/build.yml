@@ -31,6 +31,10 @@ jobs:
             fi
           done
           echo "PENDING=$pending" >> $GITHUB_ENV; echo "NEEDCLIP=$needclip" >> $GITHUB_ENV; echo "pending:$pending"
+      - name: Voice model cache
+        if: env.PENDING != ''
+        uses: actions/cache@v4
+        with: {path: /tmp/kokoro, key: kokoro-v1.0}
       - name: Install tools
         if: env.PENDING != ''
         timeout-minutes: 15
@@ -38,7 +42,7 @@ jobs:
           set -x
           sudo rm -f /var/lib/man-db/auto-update
           echo 'set man-db/auto-update false' | sudo debconf-communicate >/dev/null 2>&1 || true
-          pip install -q gTTS==2.5.4 edge-tts==7.0.2 playwright==1.47.0 pillow
+          pip install -q gTTS==2.5.4 edge-tts==7.0.2 playwright==1.47.0 pillow kokoro-onnx==0.7.0 soundfile
           if [ "$NEEDCLIP" = "1" ]; then pip install -q gdown==5.2.0 faster-whisper==1.1.1; fi
           if ! which ffmpeg; then
             # apt mirror can hang; use pip's static ffmpeg first, apt only as a fallback for clip jobs

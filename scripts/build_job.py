@@ -4,7 +4,8 @@ Job JSON (jobs/<name>.json):
 {
   "out": "media/2026-10-23/reel.mp4",
   "type": "reel",                 # or "story" (out should end .jpg)
-  "voice": "en-ZA-LukeNeural",    # optional; South African English male voice
+  "voice": "host",                # optional: host (default) | storyteller | presenter (scripts/voice.py)
+  "pace": 1.0,                    # optional: 0.95 calmer, 1.05 livelier
   "slides": [
     {"kicker": "Buyer tip", "headline": "Viewing a house this weekend?",
      "body": "3 things most buyers forget to check.",
@@ -34,9 +35,24 @@ async def _edge(text, voice, path):
     import edge_tts
     await edge_tts.Communicate(text, voice, rate="+5%").save(path)
 
-def tts(text, voice, path):
-    """Google's South African English voice (Microsoft's service blocks GitHub runners).
-    A voice starting with "edge:" tries Microsoft first."""
+def tts(text, voice, path, pace=1.0):
+    """Natural voice from scripts/voice.py. Returns the voice used.
+    Only if that fails twice: Google's basic voice, so a planned post is never missed."""
+    import voice as natural
+    if voice in natural.PRESETS:
+        for attempt in (1, 2):
+            try:
+                natural.speak(text, path, voice, pace)
+                print("voice: natural", voice, flush=True)
+                return "natural"
+            except Exception as e:
+                print(f"natural voice failed (attempt {attempt}):", repr(e), flush=True)
+        print("VOICE FALLBACK: basic Google voice used", flush=True)
+    basic_tts(text, voice, path)
+    return "basic"
+
+def basic_tts(text, voice, path):
+    """Old Google voice; "edge:<name>" tries Microsoft first (blocked on GitHub runners)."""
     if not str(voice).startswith("edge:"):
         from gtts import gTTS
         gTTS(text, lang="en", tld="co.za").save(path); return
@@ -68,13 +84,13 @@ def build(job_path):
         from PIL import Image
         Image.open(pngs[0]).convert("RGB").save(out, quality=90)
         return out
-    voice = job.get("voice", "gtts-za")
+    voice = job.get("voice", "host")
     segs, used_clips = [], []
     for i, (png, s, (ov, bg)) in enumerate(zip(pngs, job["slides"], layers)):
         say = s.get("say") or " ".join(x for x in (s.get("headline"), s.get("body")) if x)
         mp3 = os.path.join(tmp, f"v{i}.mp3")
-        tts(say, voice, mp3)
-        tempo = float(job.get("tempo", 1.2))
+        used = tts(say, voice, mp3, job.get("pace", 1.0))
+        tempo = 1.0 if used == "natural" else float(job.get("tempo", 1.2))
         lead = float(s.get("lead_silence", 0) or 0)  # hook-first: footage + on-screen hook, voice starts after `lead` s
         if lead > 0:
             mp3b = os.path.join(tmp, f"v{i}b.mp3")
