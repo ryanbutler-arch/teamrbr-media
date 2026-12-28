@@ -1,5 +1,10 @@
-bedroom 9 candidates
-bathroom 9 candidates
-kitchen 9 candidates
-pool 9 candidates
-built /home/runner/work/teamrbr-media/teamrbr-media/brand/backgrounds/video-scout/2026-12-28-1
+[0;93m2026-12-28 11:40:24.740135190 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+voice: natural presenter
+slide 0 video 'lib:water': pixabay clip 84949
+voice: natural presenter
+slide 1 video 'lib:interior': pixabay clip 122354
+voice: natural presenter
+slide 2 video 'lib:window': pixabay clip 122355
+voice: natural presenter
+slide 3 video 'lib:sunset': pixabay clip 212655
+built media/preview/voice-c-presenter.mp4
