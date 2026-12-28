@@ -75,6 +75,12 @@ def build(job_path):
         mp3 = os.path.join(tmp, f"v{i}.mp3")
         tts(say, voice, mp3)
         tempo = float(job.get("tempo", 1.2))
+        lead = float(s.get("lead_silence", 0) or 0)  # hook-first: footage + on-screen hook, voice starts after `lead` s
+        if lead > 0:
+            mp3b = os.path.join(tmp, f"v{i}b.mp3")
+            ms = int(lead * tempo * 1000)  # atempo later speeds the silence up too
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"adelay={ms}:all=1", mp3b], check=True)
+            mp3 = mp3b
         d = max(2.2, dur(mp3) / tempo + 0.3)
         seg = os.path.join(tmp, f"s{i}.mp4")
         enc = ["-af", f"atempo={tempo},apad", "-t", f"{d:.2f}", "-r", "30", "-c:v", "libx264", "-pix_fmt", "yuv420p",
