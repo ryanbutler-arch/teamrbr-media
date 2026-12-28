@@ -1,16 +1,10 @@
-[0;93m2026-12-28 11:50:07.214489080 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 11:57:39.399140875 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 voice: natural storyteller
-[Parsed_adelay_0 @ 0x2de9c440] Option 'all' not found
-[AVFilterGraph @ 0x2de756c0] Error initializing filter 'adelay' with args '1500:all=1'
-Error reinitializing filters!
-Failed to inject frame into filter network: Option not found
-Error while processing the decoded data for stream #0:0
-Traceback (most recent call last):
-  File "/home/runner/work/teamrbr-media/teamrbr-media/scripts/build_job.py", line 152, in <module>
-    print("built", build(p))
-                   ^^^^^^^^
-  File "/home/runner/work/teamrbr-media/teamrbr-media/scripts/build_job.py", line 98, in build
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"adelay={ms}:all=1", mp3b], check=True)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmpftudhbf5/v0.mp3', '-af', 'adelay=1500:all=1', '/tmp/tmpftudhbf5/v0b.mp3']' returned non-zero exit status 1.
+slide 0 video 'lib:water': pixabay clip 123661
+voice: natural storyteller
+slide 1 video 'lib:interior': pixabay clip 382645
+voice: natural storyteller
+slide 2 video 'lib:window': pixabay clip 128321
+voice: natural storyteller
+slide 3 video 'lib:sunset': pixabay clip 31028
+built media/preview/voice-default-check.mp4
