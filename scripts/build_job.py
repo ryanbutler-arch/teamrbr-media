@@ -95,7 +95,7 @@ def build(job_path):
         if lead > 0:
             mp3b = os.path.join(tmp, f"v{i}b.mp3")
             ms = int(lead * tempo * 1000)  # atempo later speeds the silence up too
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"adelay={ms}:all=1", mp3b], check=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"adelay={ms}|{ms}", mp3b], check=True)
             mp3 = mp3b
         d = max(2.2, dur(mp3) / tempo + 0.3)
         seg = os.path.join(tmp, f"s{i}.mp4")

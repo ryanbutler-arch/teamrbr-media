@@ -36,5 +36,6 @@
    "bg": "tag:dusk",
    "video": "lib:sunset"
   }
- ]
+ ],
+ "pace": 1.0
 }
