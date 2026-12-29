@@ -1,0 +1,41 @@
+{
+ "out": "media/2026-12-29/reel.mp4",
+ "type": "reel",
+ "voice": "storyteller",
+ "slides": [
+  {
+   "kicker": "The Landlord Files · Ep. 4",
+   "headline": "The missing gate remote.",
+   "body": "Move-out day at your George rental. Was it there at move-in?",
+   "say": "The missing gate remote! Your tenant's moving out, and it's gone.",
+   "bg": "brand/backgrounds/library/hq-20261228-entrance-1.jpg",
+   "video": "lib:exterior",
+   "lead_silence": 1.5
+  },
+  {
+   "kicker": "At move-in",
+   "headline": "Count every key and remote",
+   "body": "Counted and photographed at the ingoing inspection, with your tenant.",
+   "say": "Can you prove it was there? At move-in, we count and photograph every key and remote.",
+   "bg": "tag:living",
+   "video": "lib:living"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Logged on RedRabbit",
+   "body": "Dated photos, room by room. The move-in and move-out reports are compared.",
+   "say": "It's all on the RedRabbit app, compared with the move-out report.",
+   "bg": "tag:interior",
+   "video": "lib:window"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my letting checklist",
+   "body": "Next episode: The For Rent sign.",
+   "cta": "Comment LANDLORD",
+   "say": "Want my letting checklist? Comment landlord, and I'll send it to you!",
+   "bg": "tag:dusk",
+   "video": "lib:patio"
+  }
+ ]
+}
