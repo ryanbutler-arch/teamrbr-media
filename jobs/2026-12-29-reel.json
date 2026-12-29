@@ -9,7 +9,7 @@
    "body": "Move-out day at your George rental. Was it there at move-in?",
    "say": "The missing gate remote! Your tenant's moving out, and it's gone.",
    "bg": "brand/backgrounds/library/hq-20261228-entrance-1.jpg",
-   "video": "lib:exterior",
+   "video": "lib:suburb",
    "lead_silence": 1.5
   },
   {
@@ -18,15 +18,15 @@
    "body": "Counted and photographed at the ingoing inspection, with your tenant.",
    "say": "Can you prove it was there? At move-in, we count and photograph every key and remote.",
    "bg": "tag:living",
-   "video": "lib:living"
+   "video": "lib:interior"
   },
   {
    "kicker": "How we do it",
    "headline": "Logged on RedRabbit",
    "body": "Dated photos, room by room. The move-in and move-out reports are compared.",
    "say": "It's all on the RedRabbit app, compared with the move-out report.",
-   "bg": "tag:interior",
-   "video": "lib:window"
+   "bg": "tag:bedroom",
+   "video": "lib:bedroom"
   },
   {
    "kicker": "Team RBR",
