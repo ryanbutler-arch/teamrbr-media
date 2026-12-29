@@ -1,10 +1,10 @@
-[0;93m2026-12-28 11:57:39.399140875 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-29 04:39:33.226906968 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 voice: natural storyteller
-slide 0 video 'lib:water': pixabay clip 123661
+slide 0 video 'lib:exterior': pixabay clip 232418
 voice: natural storyteller
-slide 1 video 'lib:interior': pixabay clip 382645
+slide 1 video 'lib:living': pixabay clip 190776
 voice: natural storyteller
-slide 2 video 'lib:window': pixabay clip 128321
+slide 2 video 'lib:window': pixabay clip 247535
 voice: natural storyteller
-slide 3 video 'lib:sunset': pixabay clip 31028
-built media/preview/voice-default-check.mp4
+slide 3 video 'lib:patio': pixabay clip 214079
+built media/2026-12-29/reel.mp4
