@@ -8,15 +8,15 @@
    "headline": "The other application.",
    "body": "POV: you found the perfect George rental, and someone applied first.",
    "say": "The other application! You found the perfect George rental, and someone applied first.",
-   "bg": "tag:living",
-   "video": "lib:window",
+   "bg": "tag:exterior",
+   "video": "lib:exterior",
    "lead_silence": 1.5
   },
   {
    "kicker": "Next time",
    "headline": "Have your papers ready",
    "body": "Payslips, bank statements and ID, ready before you view.",
-   "say": "So, what now? Next time, have your payslips and ID ready.",
+   "say": "What now? Next time, have your payslips and ID ready.",
    "bg": "tag:interior",
    "video": "lib:cosy"
   },
@@ -26,7 +26,7 @@
    "body": "Send me all three and I'll let you know when something fits.",
    "say": "And send me your budget, area and move-in date. I'll tell you when something fits.",
    "bg": "tag:aerial",
-   "video": "lib:aerial"
+   "video": "lib:suburb"
   },
   {
    "kicker": "Team RBR",
