@@ -1,0 +1,41 @@
+{
+ "out": "media/2026-12-30/reel.mp4",
+ "type": "reel",
+ "voice": "storyteller",
+ "slides": [
+  {
+   "kicker": "Renting in George · Ep. 2",
+   "headline": "The other application.",
+   "body": "POV: you found the perfect George rental, and someone applied first.",
+   "say": "The other application! You found the perfect George rental, and someone applied first.",
+   "bg": "tag:living",
+   "video": "lib:window",
+   "lead_silence": 1.5
+  },
+  {
+   "kicker": "Next time",
+   "headline": "Have your papers ready",
+   "body": "Payslips, bank statements and ID, ready before you view.",
+   "say": "So, what now? Next time, have your payslips and ID ready.",
+   "bg": "tag:interior",
+   "video": "lib:cosy"
+  },
+  {
+   "kicker": "Tell me what you need",
+   "headline": "Budget, area, move-in date",
+   "body": "Send me all three and I'll let you know when something fits.",
+   "say": "And send me your budget, area and move-in date. I'll tell you when something fits.",
+   "bg": "tag:aerial",
+   "video": "lib:aerial"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my renting guide",
+   "body": "Next episode: The first lease.",
+   "cta": "Comment RENT",
+   "say": "Want my renting guide? Comment rent, and I'll send it to you!",
+   "bg": "tag:dusk",
+   "video": "lib:sunset"
+  }
+ ]
+}
