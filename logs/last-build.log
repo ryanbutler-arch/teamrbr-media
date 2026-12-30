@@ -1,10 +1,9 @@
-[0;93m2026-12-29 04:41:55.555370797 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 voice: natural storyteller
-slide 0 video 'lib:suburb': pixabay clip 136838
+slide 0 video 'lib:window': pixabay clip 84910
 voice: natural storyteller
-slide 1 video 'lib:interior': pixabay clip 135141
+slide 1 video 'lib:cosy': pixabay clip 382647
 voice: natural storyteller
-slide 2 video 'lib:bedroom': pixabay clip 133872
+slide 2 video 'lib:aerial': pixabay clip 215610
 voice: natural storyteller
-slide 3 video 'lib:patio': pixabay clip 214080
-built media/2026-12-29/reel.mp4
+slide 3 video 'lib:sunset': pixabay clip 384171
+built media/2026-12-30/reel.mp4
