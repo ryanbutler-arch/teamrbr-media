@@ -1,0 +1,41 @@
+{
+ "out": "media/2026-12-31/reel.mp4",
+ "type": "reel",
+ "voice": "storyteller",
+ "slides": [
+  {
+   "kicker": "The Landlord Files · Ep. 5",
+   "headline": "The For Rent sign.",
+   "body": "Picture this: month two, and it's still up at your George rental.",
+   "say": "The For Rent sign! It's month two, and it's still up at your George rental.",
+   "bg": "tag:exterior",
+   "video": "lib:exterior",
+   "lead_silence": 1.5
+  },
+  {
+   "kicker": "Example maths",
+   "headline": "Empty months cost more",
+   "body": "Example only: R10,000 rent. One empty month = R10,000 gone. R500 less a month = R6,000 a year.",
+   "say": "What does it cost you? Say the rent is ten thousand. One empty month, and ten thousand's gone.",
+   "bg": "tag:living",
+   "video": "lib:living"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Start with the market",
+   "body": "A free rental market analysis before the sign goes up.",
+   "say": "So we start with a free rental market analysis, before the sign goes up.",
+   "bg": "tag:aerial",
+   "video": "lib:aerial"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my letting checklist",
+   "body": "Next episode: The deposit slip.",
+   "cta": "Comment LANDLORD",
+   "say": "Want my letting checklist? Comment landlord, and I'll send it to you!",
+   "bg": "tag:dusk",
+   "video": "lib:pool"
+  }
+ ]
+}
