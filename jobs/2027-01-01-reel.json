@@ -1,0 +1,41 @@
+{
+ "out": "media/2027-01-01/reel.mp4",
+ "type": "reel",
+ "voice": "storyteller",
+ "slides": [
+  {
+   "kicker": "The Landlord Files · Ep. 6",
+   "headline": "The deposit slip.",
+   "body": "Your George tenant paid a deposit. Where is it right now?",
+   "say": "The deposit slip! So, where's your tenant's deposit right now?",
+   "bg": "tag:living",
+   "video": "lib:living",
+   "lead_silence": 1.5
+  },
+  {
+   "kicker": "The rule",
+   "headline": "Interest-bearing account",
+   "body": "A rental deposit must be held in an interest-bearing account, not your everyday account.",
+   "say": "Not in your everyday account. It must sit in an interest-bearing account.",
+   "bg": "tag:interior",
+   "video": "lib:curtain"
+  },
+  {
+   "kicker": "How we do it",
+   "headline": "Compare both reports",
+   "body": "Move-in and move-out inspections on the RedRabbit app, room by room, with dated photos.",
+   "say": "At move-out, we compare the RedRabbit move-in and move-out reports, with dated photos.",
+   "bg": "tag:bedroom",
+   "video": "lib:interior"
+  },
+  {
+   "kicker": "Team RBR",
+   "headline": "Get my letting checklist",
+   "body": "Next episode: The meter reading.",
+   "cta": "Comment LANDLORD",
+   "say": "Want my letting checklist? Comment landlord, and I'll send it to you!",
+   "bg": "tag:dusk",
+   "video": "lib:patio"
+  }
+ ]
+}
