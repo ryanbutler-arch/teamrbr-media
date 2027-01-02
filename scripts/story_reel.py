@@ -10,6 +10,7 @@
   {"video": "lib:water", "bg": "tag:bathroom", "title": "Read the meter.", "say": "...", "cap": "...|..."},
   {"video": "lib:sunset", "bg": "tag:dusk", "title": "Get the checklist", "cta": "Comment LANDLORD", "next": "Next episode: ...", "say": "...", "cap": "..."}]}
 
+A scene may use {"clip": "<key under clips in stories.json>", "start": <seconds>} instead of a photo: Ryan's own footage.
 "say" is read aloud (numbers as words); "cap" is the same words as captions, | between cards.
 Scenes with "video"/"bg" are stock or AI pictures and are labelled "Illustrative image" automatically.
 Ryan's photo (brand/ryan-photo.jpg) sits top right throughout. It is never altered or animated.
@@ -59,7 +60,7 @@ def validate(job):
     make_post.check_wording(job)
     sc = job["scenes"]
     if not 2 <= len(sc) <= 6: sys.exit("needs 3 to 5 scenes for a Reel, 2 for a Story")
-    if "photo" not in sc[0] or "hook" not in sc[0]: sys.exit("scene 1 must be an area story: a real George photo and a hook")
+    if not ("photo" in sc[0] or "clip" in sc[0]) or "hook" not in sc[0]: sys.exit("scene 1 must be an area story: a real George photo and a hook")
     if "cta" not in sc[-1]: sys.exit("last scene needs a cta")
     for i, s in enumerate(sc):
         if not s.get("say") or not s.get("cap"): sys.exit(f"scene {i+1} needs say and cap")
@@ -172,7 +173,7 @@ def place_clip(ph, d, path):
 
 def build(job_path):
     job = json.load(open(job_path)); validate(job); sc = job["scenes"]; out = os.path.join(REPO, job["out"]); os.makedirs(os.path.dirname(out), exist_ok=True)
-    photos = json.load(open(B("places", "stories.json")))["photos"]; tmp = tempfile.mkdtemp()
+    bank = json.load(open(B("places", "stories.json"))); photos, clips = bank["photos"], bank.get("clips", {}); tmp = tempfile.mkdtemp()
     tms, total, mix = narrate(sc, tmp); story = tms[0]["t1"]
     print(f"story {story:.1f}s, total {total:.1f}s", flush=True)
     if story > 10.5: sys.exit(f"area story is {story:.1f} s; it must be 10 s or less")
@@ -180,7 +181,11 @@ def build(job_path):
     segs, used, usedbg = [], [], set()
     for i, (s, tm) in enumerate(zip(sc, tms)):
         d = tm["t1"] - tm["t0"] + (X if i < len(sc) - 1 else 0); credit = "Illustrative image"; src = None
-        if s.get("photo"):
+        if s.get("clip"):  # Ryan's own footage, listed under "clips" in stories.json; sound already removed
+            c = clips[s["clip"]]; credit = c["credit"]; inp = ["-ss", str(s.get("start", 0)), "-i", B("places", c["file"])]; base = video_bg.filter_for(d)
+            if s.get("start", 0) + d > c["seconds"]: sys.exit(f"scene {i+1}: clip too short for its line")
+            print(f"slide {i} own clip {s['clip']}", flush=True)
+        elif s.get("photo"):
             ph = photos[s["photo"]]; credit = ph["credit"]; src = os.path.join(tmp, f"p{i}.mp4"); place_clip(ph, d, src); inp = ["-i", src]; base = "[0]null[b]"
             print(f"slide {i} place photo {s['photo']}", flush=True)
         else:

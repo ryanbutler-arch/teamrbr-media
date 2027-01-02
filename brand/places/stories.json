@@ -294,5 +294,14 @@
   }
  ],
  "_checked": "2027-01-02",
- "_note": "photo_wanted = a real photo of this place would suit better. Until it exists, never say 'this' or 'see this' over the wide photo."
+ "_note": "photo_wanted = a real photo of this place would suit better. Until it exists, never say 'this' or 'see this' over the wide photo.",
+ "clips": {
+  "ryan-swing": {
+   "file": "ryan-swing.mp4",
+   "seconds": 16,
+   "credit": "Ryan Butler in the forest above George, May 2022",
+   "by": "Ryan's own video. He said the man on the swing is him and approved its use on 2 January 2027.",
+   "rule": "Made for The Landlord Files Ep. 8 (7 January 2027). Do not use it in another post unless Ryan asks."
+  }
+ }
 }

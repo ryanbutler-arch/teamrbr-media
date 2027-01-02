@@ -1,0 +1,42 @@
+{
+ "out": "media/2027-01-07/reel.mp4",
+ "type": "storytelling",
+ "series": "The Landlord Files · Ep. 8",
+ "place": "Forest above George",
+ "scenes": [
+  {
+   "clip": "ryan-swing",
+   "start": 9.5,
+   "credit": "Ryan Butler in the forest above George, May 2022",
+   "hook": [
+    "Yes, that's Ryan",
+    "on the swing."
+   ],
+   "say": "Yes, that's Ryan on the swing. Somewhere in the forest above George.",
+   "cap": "Yes, that's Ryan on the swing.|Somewhere in the forest|above George."
+  },
+  {
+   "clip": "ryan-swing",
+   "start": 0,
+   "credit": "Ryan Butler in the forest above George, May 2022",
+   "title": "Check the rope first.",
+   "say": "But here's the thing. You check the rope before you jump. So why hand over your keys without checking the tenant?",
+   "cap": "But here's the thing.|You check the rope|before you jump.|So why hand over your keys|without checking the tenant?"
+  },
+  {
+   "bg": "tag:entrance",
+   "title": "Credit check. Every applicant.",
+   "say": "Ryan's team runs a TPN credit check on every applicant, with their written consent, before anyone signs.",
+   "cap": "Ryan's team runs|a TPN credit check|on every applicant,|with their written consent,|before anyone signs.",
+   "video": "lib:living"
+  },
+  {
+   "bg": "tag:dusk",
+   "title": "Get the letting checklist",
+   "cta": "Comment LANDLORD",
+   "say": "Want his letting checklist? Comment landlord, and Ryan will send it to you.",
+   "cap": "Want his letting checklist?|Comment LANDLORD,|and Ryan will send it to you.",
+   "video": "lib:sunset"
+  }
+ ]
+}
