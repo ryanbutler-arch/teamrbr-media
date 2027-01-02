@@ -77,6 +77,15 @@
     0.95
    ],
    "by": "Ryan Butler, supplied 2 January 2027"
+  },
+  "blou-dam": {
+   "file": "blou-dam.jpg",
+   "credit": "Blou Dam, the old Witfontein quarry, George",
+   "pan": [
+    0.35,
+    0.95
+   ],
+   "by": "Supplied by Ryan Butler, 2 January 2027"
   }
  },
  "stories": [
@@ -270,6 +279,18 @@
     "https://en.wikipedia.org/wiki/George,_South_Africa"
    ],
    "photo_wanted": "York Street"
+  },
+  {
+   "id": "blou-dam-quarry",
+   "photo": "blou-dam",
+   "fact": "Blou Dam is the old Witfontein quarry, now filled with water. George Municipality warned the public on 4 December 2026 not to swim, dive or jump there.",
+   "say": "See this lake? It's actually an old quarry outside George. Beautiful to look at, but the municipality warns people not to swim.",
+   "sources": [
+    "https://www.george.gov.za/notices/50633/",
+    "https://www.georgeherald.com/News/Article/General/water-reservoir-not-viable-20170711",
+    "https://www.georgeherald.com/News/Article/Local-News/george-municipality-warns-residents-and-visitors-against-swimming-at-blou-dam-at-witfontein-quarry-202612071147"
+   ],
+   "rule": "ALWAYS keep the no-swimming warning in the voice and the captions. Never give directions, never call it a swimming spot, never invite people to visit."
   }
  ],
  "_checked": "2027-01-02",
