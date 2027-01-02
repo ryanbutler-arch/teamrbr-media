@@ -1,20 +1,130 @@
 {
  "_rules": "Checked area stories for the opening of storytelling Reels. Every fact needs two independent sources before it is added. Photos are real, public domain or CC0 (Wikimedia Commons). Never caption a photo as something it does not show.",
  "photos": {
-  "st-marks": {"file": "st-marks.jpg", "credit": "St Mark's Cathedral, George", "pan": [0.35, 0.75]},
-  "george-peak": {"file": "george-peak.jpg", "credit": "George Peak and Cradock Peak, Outeniqua Mountains", "pan": [0.35, 0.8]},
-  "george-cross": {"file": "george-cross.jpg", "credit": "The cross above George, Outeniqua Mountains", "pan": [0.5, 0.5]},
-  "wilderness-beach": {"file": "wilderness-beach.jpg", "credit": "Wilderness beach, near George", "pan": [0.15, 0.7]},
-  "wilderness-coast": {"file": "wilderness-coast.jpg", "credit": "The coast at Wilderness, near George", "pan": [0.2, 0.7]}
+  "st-marks": {
+   "file": "st-marks.jpg",
+   "credit": "St Mark's Cathedral, George",
+   "pan": [
+    0.35,
+    0.75
+   ]
+  },
+  "george-peak": {
+   "file": "george-peak.jpg",
+   "credit": "George Peak and Cradock Peak, Outeniqua Mountains",
+   "pan": [
+    0.35,
+    0.8
+   ]
+  },
+  "george-cross": {
+   "file": "george-cross.jpg",
+   "credit": "The cross above George, Outeniqua Mountains",
+   "pan": [
+    0.5,
+    0.5
+   ]
+  },
+  "wilderness-beach": {
+   "file": "wilderness-beach.jpg",
+   "credit": "Wilderness beach, near George",
+   "pan": [
+    0.15,
+    0.7
+   ]
+  },
+  "wilderness-coast": {
+   "file": "wilderness-coast.jpg",
+   "credit": "The coast at Wilderness, near George",
+   "pan": [
+    0.2,
+    0.7
+   ]
+  }
  },
  "stories": [
-  {"id": "st-marks-1850", "photo": "st-marks", "fact": "St Mark's Cathedral in George was designed by Sophy Gray, the bishop's wife, and consecrated on 7 December 1850.", "say": "See this little stone church? The bishop's wife designed it. It's been standing in George since eighteen fifty.", "sources": ["https://en.wikipedia.org/wiki/St_Mark%27s_Cathedral,_George,_Western_Cape", "https://southafrica.co.za/historic-buildings-george.html"]},
-  {"id": "outeniqua-honey", "photo": "george-peak", "fact": "Outeniqua is usually interpreted as the people who carry honey.", "say": "See those mountains? Their name, Outeniqua, is said to mean the people who carry honey.", "sources": ["https://dsae.co.za/entry/Outeniqua/e05451", "https://capenature.co.za/reserves/outeniqua-nature-reserve"]},
-  {"id": "outeniqua-pass-pows", "photo": "george-peak", "fact": "About 500 Italian prisoners of war, camped near Blanco between 1942 and 1945, worked on the Outeniqua Pass. The pass was finished in 1951.", "say": "See those mountains? In the nineteen forties, hundreds of Italian prisoners of war helped build a road over them.", "sources": ["https://newcontree.org.za/index.php/nc/article/view/243/295", "https://www.georgeherald.com/News/Article/General/the-legacy-of-italian-pows-in-george-202307260452", "https://sahris.org.za/node/106540"]},
-  {"id": "montagu-pass-1847", "photo": "george-peak", "fact": "The Montagu Pass opened in December 1847 and cut the mountain crossing from about three days to about three hours.", "say": "Crossing those mountains once took three days. Then, in eighteen forty-seven, a new road made it three hours.", "sources": ["https://sahistory.org.za/place/montagu-pass", "https://en.wikipedia.org/wiki/Montagu_Pass"]},
-  {"id": "blanco-whitesville", "photo": "george-peak", "fact": "Blanco was first called Whitesville, after Henry Fancourt White, who built the Montagu Pass.", "say": "Blanco wasn't always Blanco. It was first called Whitesville, after the man who built the road over the mountain.", "sources": ["https://en.wikipedia.org/wiki/Montagu_Pass", "https://sahistory.org.za/place/montagu-pass"], "check": "Re-open both sources before first use; the name story was confirmed from several sources on 2 January 2027."},
-  {"id": "george-1811", "photo": "george-cross", "fact": "George was founded in 1811 and named after King George III.", "say": "This town was named after a king. George the Third, in eighteen eleven.", "sources": ["https://www.gardenroute.com/content/view/71/", "https://en.wikipedia.org/wiki/George,_South_Africa"]},
-  {"id": "pacaltsdorp-church-1825", "photo": "george-cross", "fact": "The stone mission church in Pacaltsdorp dates from 1825.", "say": "Down in Pacaltsdorp, there's a stone church that's been standing since eighteen twenty-five.", "sources": ["SAHRA / SAHRIS site record", "George Herald", "South African History Online"]},
-  {"id": "kaaimans-1928", "photo": "wilderness-coast", "fact": "The first scheduled train crossed the Kaaimans River railway bridge on 30 November 1928. It is now a provincial heritage site.", "say": "Just along this coast, a railway bridge curves over the Kaaimans River. The first train crossed it in nineteen twenty-eight.", "sources": ["https://theheritageportal.co.za/node/5271", "https://www.georgeherald.com/News/Article/General/kaaimans-bridge-now-provincial-heritage-site-202211170206"]}
- ]
+  {
+   "id": "st-marks-1850",
+   "photo": "st-marks",
+   "fact": "St Mark's Cathedral in George was designed by Sophy Gray, the bishop's wife, and consecrated on 7 December 1850.",
+   "say": "See this little stone church? The bishop's wife designed it. It's been standing in George since eighteen fifty.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Mark%27s_Cathedral,_George,_Western_Cape",
+    "https://southafrica.co.za/historic-buildings-george.html"
+   ]
+  },
+  {
+   "id": "outeniqua-honey",
+   "photo": "george-peak",
+   "fact": "Outeniqua is usually interpreted as the people who carry honey.",
+   "say": "See those mountains? Their name, Outeniqua, is said to mean the people who carry honey.",
+   "sources": [
+    "https://dsae.co.za/entry/Outeniqua/e05451",
+    "https://capenature.co.za/reserves/outeniqua-nature-reserve"
+   ]
+  },
+  {
+   "id": "outeniqua-pass-pows",
+   "photo": "george-peak",
+   "fact": "About 500 Italian prisoners of war, camped near Blanco between 1942 and 1945, worked on the Outeniqua Pass. The pass was finished in 1951.",
+   "say": "See those mountains? In the nineteen forties, hundreds of Italian prisoners of war helped build a road over them.",
+   "sources": [
+    "https://newcontree.org.za/index.php/nc/article/view/243/295",
+    "https://www.georgeherald.com/News/Article/General/the-legacy-of-italian-pows-in-george-202307260452",
+    "https://sahris.org.za/node/106540"
+   ]
+  },
+  {
+   "id": "montagu-pass-1847",
+   "photo": "george-peak",
+   "fact": "The Montagu Pass opened in December 1847 and cut the mountain crossing from about three days to about three hours.",
+   "say": "Crossing those mountains once took three days. Then, in eighteen forty-seven, a new road made it three hours.",
+   "sources": [
+    "https://sahistory.org.za/place/montagu-pass",
+    "https://en.wikipedia.org/wiki/Montagu_Pass"
+   ]
+  },
+  {
+   "id": "blanco-whitesville",
+   "photo": "george-peak",
+   "fact": "Blanco was first called Whitesville, after Henry Fancourt White, who built the Montagu Pass.",
+   "say": "Blanco wasn't always Blanco. It was first called Whitesville, after the man who built the road over the mountain.",
+   "sources": [
+    "https://sahistory.org.za/place/montagu-pass",
+    "https://theheritageportal.co.za/node/5625"
+   ]
+  },
+  {
+   "id": "george-1811",
+   "photo": "george-cross",
+   "fact": "George was founded in 1811 and named after King George III.",
+   "say": "This town was named after a king. George the Third, in eighteen eleven.",
+   "sources": [
+    "https://www.gardenroute.com/content/view/71/",
+    "https://en.wikipedia.org/wiki/George,_South_Africa"
+   ]
+  },
+  {
+   "id": "pacaltsdorp-church-1825",
+   "photo": "george-cross",
+   "fact": "The stone mission church in Pacaltsdorp dates from 1825.",
+   "say": "Down in Pacaltsdorp, there's a stone church that's been standing since eighteen twenty-five.",
+   "sources": [
+    "https://www.georgeherald.com/News/Article/Local-News/community-steps-up-to-reclaim-pacaltsdorp-s-proud-history-202508130217",
+    "https://sahris.sahra.org.za/sites/920300007",
+    "https://westerncape.gov.za/dept/cas/documents/public_info/P/19527"
+   ]
+  },
+  {
+   "id": "kaaimans-1928",
+   "photo": "wilderness-coast",
+   "fact": "The first scheduled train crossed the Kaaimans River railway bridge on 30 November 1928. It is now a provincial heritage site.",
+   "say": "Just along this coast, a railway bridge curves over the Kaaimans River. The first train crossed it in nineteen twenty-eight.",
+   "sources": [
+    "https://theheritageportal.co.za/node/5271",
+    "https://www.georgeherald.com/News/Article/General/kaaimans-bridge-now-provincial-heritage-site-202211170206"
+   ]
+  }
+ ],
+ "_checked": "2027-01-02"
 }

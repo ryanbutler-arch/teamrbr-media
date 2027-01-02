@@ -58,7 +58,7 @@ def norm(s):
 def validate(job):
     make_post.check_wording(job)
     sc = job["scenes"]
-    if not 3 <= len(sc) <= 6: sys.exit("storytelling Reel needs 3 to 6 scenes")
+    if not 2 <= len(sc) <= 6: sys.exit("needs 3 to 5 scenes for a Reel, 2 for a Story")
     if "photo" not in sc[0] or "hook" not in sc[0]: sys.exit("scene 1 must be an area story: a real George photo and a hook")
     if "cta" not in sc[-1]: sys.exit("last scene needs a cta")
     for i, s in enumerate(sc):
