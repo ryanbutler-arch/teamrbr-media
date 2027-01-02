@@ -100,7 +100,7 @@ def narrate(scenes, tmp):
     ff("-i", v, "-i", m, "-filter_complex",
        "[0]aresample=44100,highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,equalizer=f=3500:t=q:w=1:g=2,"
        "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2[v];[1]volume=0.55[m];"
-       "[v][m]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=8,aresample=44100,aformat=channel_layouts=stereo[o]",
+       "[v][m]amix=inputs=2:duration=longest:dropout_transition=1000,volume=2,loudnorm=I=-15:TP=-1.5:LRA=8,aresample=44100,aformat=channel_layouts=stereo[o]",
        "-map", "[o]", "-c:a", "aac", "-b:a", "160k", mix)
     return out, t, mix
 
@@ -196,10 +196,13 @@ def build(job_path):
             inp += ["-i", p]; en = "" if n == 0 else f":enable='between(t,{a:.3f},{b - .001:.3f})'"
             fc += f";[{prev}][{n+1}]overlay=0:0{en}[l{n}]"; prev = f"l{n}"
         seg = os.path.join(tmp, f"s{i}.mp4"); ff(*inp, "-filter_complex", fc + f";[{prev}]fps=30,setsar=1,format=yuv420p[v]", "-map", "[v]", "-t", f"{d:.3f}", "-an", "-c:v", "libx264", "-crf", "15", "-preset", "veryfast", seg); segs.append(seg)
-    cp = os.path.join(tmp, "chrome.png"); chrome(job, cp); a = []; fc = ""; prev = "0"
+    cp = os.path.join(tmp, "chrome.png"); chrome(job, cp); a = []; prev = "b0"
+    # crossfades by alpha overlay: the runner's ffmpeg (4.2) has no xfade
+    fc = f"[0]tpad=stop_mode=clone:stop_duration={total:.2f},setpts=PTS-STARTPTS[b0];"
     for g in segs: a += ["-i", g]
     for i in range(1, len(segs)):
-        fc += f"[{prev}][{i}]xfade=transition=fade:duration={X}:offset={tms[i]['t0']:.3f}[x{i}];"; prev = f"x{i}"
+        fc += (f"[{i}]format=yuva420p,fade=t=in:st=0:d={X}:alpha=1,setpts=PTS-STARTPTS+{tms[i]['t0']:.3f}/TB[f{i}];"
+               f"[{prev}][f{i}]overlay=0:0:eof_action=pass[x{i}];"); prev = f"x{i}"
     n = len(segs); part = out + ".part.mp4"
     ff(*a, "-i", cp, "-i", mix, "-filter_complex", fc + f"[{prev}][{n}]overlay=0:0,format=yuv420p[v]", "-map", "[v]", "-map", f"{n+1}:a", "-c:v", "libx264", "-crf", "20",
        "-maxrate", "4500k", "-bufsize", "9000k", "-preset", "medium", "-c:a", "copy", "-t", f"{total:.2f}", "-movflags", "+faststart", part)
