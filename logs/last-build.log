@@ -1,22 +1,11 @@
+[0;93m2027-01-02 06:29:55.888162662 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 voice: natural storyteller
 voice: natural storyteller
 voice: natural storyteller
 voice: natural storyteller
-[Parsed_amix_6 @ 0xdfeb700] Option 'normalize' not found
-[AVFilterGraph @ 0xdf441c0] Error initializing filter 'amix' with args 'inputs=2:normalize=0:duration=longest'
-Error initializing complex filters.
-Option not found
-Traceback (most recent call last):
-  File "/home/runner/work/teamrbr-media/teamrbr-media/scripts/build_job.py", line 150, in <module>
-    print("built", story_reel.build(p))
-                   ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/teamrbr-media/teamrbr-media/scripts/story_reel.py", line 174, in build
-    tms, total, mix = narrate(sc, tmp); story = tms[0]["t1"]
-                      ^^^^^^^^^^^^^^^^
-  File "/home/runner/work/teamrbr-media/teamrbr-media/scripts/story_reel.py", line 100, in narrate
-    ff("-i", v, "-i", m, "-filter_complex",
-  File "/home/runner/work/teamrbr-media/teamrbr-media/scripts/story_reel.py", line 51, in ff
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *map(str, a)], check=True)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmppbmvfq8z/v.wav', '-i', '/tmp/tmppbmvfq8z/m.wav', '-filter_complex', '[0]aresample=44100,highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,equalizer=f=3500:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2[v];[1]volume=0.55[m];[v][m]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=8,aresample=44100,aformat=channel_layouts=stereo[o]', '-map', '[o]', '-c:a', 'aac', '-b:a', '160k', '/tmp/tmppbmvfq8z/mix.m4a']' returned non-zero exit status 1.
+story 5.4s, total 24.1s
+slide 0 place photo st-marks
+slide 1 video 'lib:water': pixabay clip 25640
+slide 2 video 'lib:interior': pixabay clip 133872
+slide 3 video 'lib:sunset': pixabay clip 236740
+built /home/runner/work/teamrbr-media/teamrbr-media/media/preview/storytelling-1.mp4
