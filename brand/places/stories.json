@@ -40,6 +40,43 @@
     0.2,
     0.7
    ]
+  },
+  "railway-tunnel": {
+   "file": "railway-tunnel.jpg",
+   "credit": "Railway tunnel above George, dated 1912",
+   "pan": [
+    0.1,
+    0.3
+   ],
+   "drop": 250,
+   "by": "Ryan Butler, supplied 2 January 2027"
+  },
+  "george-view": {
+   "file": "george-view.jpg",
+   "credit": "George from the Outeniqua foothills",
+   "pan": [
+    0.25,
+    0.8
+   ],
+   "by": "Ryan Butler, supplied 2 January 2027"
+  },
+  "kaaimans-bridge": {
+   "file": "kaaimans-bridge.jpg",
+   "credit": "Kaaimans River railway bridge, near Wilderness",
+   "pan": [
+    0.3,
+    0.75
+   ],
+   "by": "Ryan Butler, supplied 2 January 2027"
+  },
+  "kaaimans-mouth": {
+   "file": "kaaimans-mouth.jpg",
+   "credit": "Kaaimans River mouth, near Wilderness",
+   "pan": [
+    0.35,
+    0.95
+   ],
+   "by": "Ryan Butler, supplied 2 January 2027"
   }
  },
  "stories": [
@@ -96,9 +133,9 @@
   },
   {
    "id": "george-1811",
-   "photo": "george-cross",
+   "photo": "george-view",
    "fact": "George was founded in 1811 and named after King George III.",
-   "say": "This town was named after a king. George the Third, in eighteen eleven.",
+   "say": "See all those rooftops? That's George, a town named after a king, back in eighteen eleven.",
    "sources": [
     "https://www.gardenroute.com/content/view/71/",
     "https://en.wikipedia.org/wiki/George,_South_Africa"
@@ -106,9 +143,9 @@
   },
   {
    "id": "pacaltsdorp-church-1825",
-   "photo": "george-cross",
+   "photo": "george-view",
    "fact": "The stone mission church in Pacaltsdorp dates from 1825.",
-   "say": "Down in Pacaltsdorp, there's a stone church that's been standing since eighteen twenty-five.",
+   "say": "Somewhere down there, in Pacaltsdorp, is a stone church that's been standing since eighteen twenty-five.",
    "sources": [
     "https://www.georgeherald.com/News/Article/Local-News/community-steps-up-to-reclaim-pacaltsdorp-s-proud-history-202508130217",
     "https://sahris.sahra.org.za/sites/920300007",
@@ -117,14 +154,124 @@
   },
   {
    "id": "kaaimans-1928",
-   "photo": "wilderness-coast",
+   "photo": "kaaimans-bridge",
    "fact": "The first scheduled train crossed the Kaaimans River railway bridge on 30 November 1928. It is now a provincial heritage site.",
-   "say": "Just along this coast, a railway bridge curves over the Kaaimans River. The first train crossed it in nineteen twenty-eight.",
+   "say": "See that curved railway bridge? It's at the Kaaimans River, and the first train crossed it in nineteen twenty-eight.",
    "sources": [
     "https://theheritageportal.co.za/node/5271",
     "https://www.georgeherald.com/News/Article/General/kaaimans-bridge-now-provincial-heritage-site-202211170206"
    ]
+  },
+  {
+   "id": "tunnel-1912",
+   "photo": "railway-tunnel",
+   "fact": "The tunnel is dated 1912. The railway from George over the Outeniqua Mountains to Oudtshoorn opened on 6 August 1913.",
+   "say": "See the date above this tunnel? Nineteen twelve. A year later, trains were running over the mountain to Oudtshoorn.",
+   "sources": [
+    "https://www.sites.google.com/site/soulorailway/soul-of-a-railway/system-3-cape-midland/part-18-power-to-oudtshoorn",
+    "https://en.wikipedia.org/wiki/Outeniqua_Railroad_Pass",
+    "The date cast into the tunnel itself"
+   ]
+  },
+  {
+   "id": "seven-tunnels",
+   "photo": "railway-tunnel",
+   "fact": "Seven tunnels were cut for the railway from George to Oudtshoorn, built between 1908 and 1913.",
+   "say": "How do you get a train over the Outeniqua mountains? You dig. Seven tunnels, and about five years of work.",
+   "sources": [
+    "https://www.sites.google.com/site/soulorailway/soul-of-a-railway/system-3-cape-midland/part-18-power-to-oudtshoorn",
+    "https://en.wikipedia.org/wiki/Outeniqua_Railroad_Pass"
+   ]
+  },
+  {
+   "id": "tea-coloured-rivers",
+   "photo": "kaaimans-mouth",
+   "fact": "Many Garden Route rivers, the Kaaimans included, are amber to tea-coloured because tannins from decaying plants stain the water.",
+   "say": "Ever wondered why our rivers look like tea? It works the same way. Leaves and fynbos stain the water.",
+   "sources": [
+    "https://www.thesaunter.co.za/listing/touws-river-waterfall/",
+    "https://www.capenature.co.za/news/2024/fish-and-forests-sampling-the-rivers-of-the-garden-route-nature-reserve-complex",
+    "https://www.mountainpassessouthafrica.co.za/tags/george.html"
+   ]
+  },
+  {
+   "id": "museum-four-lives",
+   "photo": "george-view",
+   "fact": "The George Museum building was built as the Drostdy from 1812, burnt down in 1826, was rebuilt, became the Victoria Hotel and has been the museum since 1976.",
+   "say": "One building in Courtenay Street has been a magistrate's home, a ruin, a hotel, and now, the George Museum.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Museum",
+    "https://www.gardenroute.com/george-museum_content_op_view_id_52"
+   ],
+   "photo_wanted": "George Museum, Courtenay Street"
+  },
+  {
+   "id": "library-jail",
+   "photo": "george-view",
+   "fact": "The King Edward VII Library in York Street, now the tourism office, stands on the site of George's first jail.",
+   "say": "The old library in York Street has a secret. Long before the books, it's where George's first jail stood.",
+   "sources": [
+    "https://southafrica.co.za/historic-buildings-george.html",
+    "https://www.gov.za/bicentennial-establishment-town-george-dr-ivan-meyer-western-cape-mec-cultural-affairs-sports-and"
+   ],
+   "photo_wanted": "Old library and tourism office, York Street"
+  },
+  {
+   "id": "catholic-church-1840s",
+   "photo": "george-view",
+   "fact": "St Peter and St Paul in George dates from the early 1840s. Sources disagree on whether it is the oldest or second-oldest Catholic church in South Africa, so say 'one of the oldest'.",
+   "say": "George has one of the oldest Catholic churches in South Africa. It's been here since the early eighteen forties.",
+   "sources": [
+    "https://southafrica.co.za/historic-buildings-george.html",
+    "https://www.scross.co.za/2011/07/hopes-and-fears-for-george/"
+   ],
+   "photo_wanted": "St Peter and St Paul Catholic Church"
+  },
+  {
+   "id": "moederkerk-1842",
+   "photo": "george-view",
+   "fact": "The Dutch Reformed Moederkerk in George was completed and consecrated in 1842.",
+   "say": "Somewhere among those rooftops is the Mother Church. It opened its doors in eighteen forty-two, and it's still in use.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moederkerk,_George",
+    "https://www.georgeherald.com/Community/Article/Heritage/dr-mother-church-tales-of-the-beginnings-202410081025"
+   ],
+   "photo_wanted": "Moederkerk, Courtenay Street"
+  },
+  {
+   "id": "royal-train-coach",
+   "photo": "railway-tunnel",
+   "fact": "The Outeniqua (Transnet) Transport Museum in George displays a coach from the 1947 Royal Train.",
+   "say": "George has a royal secret, parked indoors. A coach from the nineteen forty-seven royal train, at the transport museum.",
+   "sources": [
+    "https://wesgro.co.za/travel/attractions/outeniqua-power-van",
+    "https://www.fodors.com/world/africa-and-middle-east/south-africa/the-garden-route-and-the-little-karoo/places/george/things-to-do/sights"
+   ],
+   "photo_wanted": "Transport Museum, Mission Road"
+  },
+  {
+   "id": "toll-two-pennies",
+   "photo": "george-peak",
+   "fact": "After the Montagu Pass opened in December 1847, the toll was two pennies per wheel and one penny per ox.",
+   "say": "Crossing those mountains wasn't free. In the eighteen forties, you paid two pennies a wheel, and one for every ox.",
+   "sources": [
+    "https://www.pressreader.com/south-africa/george-herald/20190221/281891594551934",
+    "https://en.wikipedia.org/wiki/Montagu_Pass"
+   ],
+   "photo_wanted": "Old Toll House, Montagu Pass"
+  },
+  {
+   "id": "york-street-duke",
+   "photo": "george-view",
+   "fact": "York Street is named after the Duke of York, second son of King George III.",
+   "say": "The town's named after a king. So who's York Street named after? His second son, the Duke of York.",
+   "sources": [
+    "https://www.gardenroute.com/content/view/71/",
+    "https://en.wikipedia.org/wiki/George,_South_Africa"
+   ],
+   "photo_wanted": "York Street"
   }
  ],
- "_checked": "2027-01-02"
+ "_checked": "2027-01-02",
+ "_note": "photo_wanted = a real photo of this place would suit better. Until it exists, never say 'this' or 'see this' over the wide photo."
 }

@@ -158,12 +158,14 @@ def place_clip(ph, d, path):
     im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).crop((0, 0, round(im.width * k), 1300))
     b = np.array(ImageOps.fit(im, (W // 8, H // 8)).filter(ImageFilter.GaussianBlur(12)).resize((W, H), Image.BICUBIC)).astype(np.float32) * .45
     m = np.clip((1300 - np.arange(1300)) / 330, 0, 1)[:, None, None].astype(np.float32); n = int(d * 30) + 1; r = im.width - W; x0, x1 = ph["pan"]
+    dr = int(ph.get("drop", 0))  # start the photo lower, so detail at its top edge clears the header
+    if dr: m *= np.clip(np.arange(1300) / 12, 0, 1)[:, None, None].astype(np.float32)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-",
                           "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
     for j in range(n):
         x = r * (x0 + (x1 - x0) * j / n)
         f = np.array(im.transform((W, 1300), Image.AFFINE, (1, 0, x, 0, 1, 0), Image.BILINEAR)).astype(np.float32)
-        o = b.copy(); o[:1300] = f * m + o[:1300] * (1 - m); p.stdin.write(o.clip(0, 255).astype(np.uint8).tobytes())
+        o = b.copy(); o[dr:dr + 1300] = f * m + o[dr:dr + 1300] * (1 - m); p.stdin.write(o.clip(0, 255).astype(np.uint8).tobytes())
     p.stdin.close()
     if p.wait(): sys.exit("place photo failed")
 
