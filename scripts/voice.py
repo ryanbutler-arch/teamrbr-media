@@ -22,6 +22,8 @@ SAY_AS = {
     "geyser": "ɡˈiːzə", "geysers": "ɡˈiːzəz",
     "Pacaltsdorp": "pˈakəltsdˌɔːp", "Denneoord": "dˈɛnəˌʊət", "Loerie": "lˈʊəɹi",
     "Dormehls": "dˈɔːməlz", "braai": "bɹˈaɪ", "WeconnectU": "wiː kənˈɛkt jˈuː",
+    "Blanco": "blˈaŋkəʊ", "Outeniqua": "ˌəʊtənˈiːkwə", "Outeniquas": "ˌəʊtənˈiːkwəz", "Fancourt": "fˈankɔːt",
+    "Montagu": "mˈɒntəɡjˌuː", "Whitesville": "wˈaɪtsvɪl", "Kaaimans": "kˈaɪmənz", "Desré": "dˈɛzɹeɪ", "VAT": "vˈat",
 }
 # gentle studio finish: remove rumble, add clarity, even out level, Instagram loudness
 MASTER = ("highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,equalizer=f=3500:t=q:w=1:g=2,"

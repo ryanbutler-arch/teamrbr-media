@@ -145,6 +145,9 @@ if __name__ == "__main__":
         elif t == "video_scout":
             import video_bg
             print("built", video_bg.scout(p))
+        elif t == "storytelling":
+            import story_reel
+            print("built", story_reel.build(p))
         elif t == "clip":
             import clip_job
             print("built", clip_job.build(p))

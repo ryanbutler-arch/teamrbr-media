@@ -1,0 +1,20 @@
+{
+ "out": "media/preview/storytelling-1.mp4",
+ "type": "storytelling",
+ "series": "The Landlord Files",
+ "place": "George, Garden Route",
+ "scenes": [
+  {"photo": "st-marks", "hook": ["See this little", "stone church?"],
+   "say": "See this little stone church? It's been standing in George since eighteen fifty.",
+   "cap": "See this little stone church?|It's been standing in George|since 1850."},
+  {"video": "lib:water", "bg": "tag:garden", "title": "Your rental won't look after itself.",
+   "say": "Buildings last when somebody looks after them. So, who's reading the water meter at your rental?",
+   "cap": "Buildings last when somebody|looks after them.|So, who's reading the water meter|at your rental?"},
+  {"video": "lib:interior", "bg": "tag:interior", "title": "Photograph it. Date it.",
+   "say": "Photograph the meter at move-in and move-out. Ryan's team does it on RedRabbit, with dated photos.",
+   "cap": "Photograph the meter|at move-in and move-out.|Ryan's team does it on RedRabbit,|with dated photos."},
+  {"video": "lib:sunset", "bg": "tag:dusk", "title": "Get the letting checklist", "cta": "Comment LANDLORD",
+   "say": "Want his letting checklist? Comment landlord, and Ryan will send it to you.",
+   "cap": "Want his letting checklist?|Comment LANDLORD,|and Ryan will send it to you."}
+ ]
+}
