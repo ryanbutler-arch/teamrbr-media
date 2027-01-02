@@ -1,11 +1,11 @@
-[0;93m2027-01-02 06:29:55.888162662 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2027-01-02 08:50:09.925452889 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 voice: natural storyteller
 voice: natural storyteller
 voice: natural storyteller
 voice: natural storyteller
-story 5.4s, total 24.1s
-slide 0 place photo st-marks
-slide 1 video 'lib:water': pixabay clip 25640
-slide 2 video 'lib:interior': pixabay clip 133872
-slide 3 video 'lib:sunset': pixabay clip 236740
-built /home/runner/work/teamrbr-media/teamrbr-media/media/preview/storytelling-1.mp4
+story 4.9s, total 24.2s
+slide 0 own clip ryan-swing
+slide 1 own clip ryan-swing
+slide 2 video 'lib:living': pixabay clip 382647
+slide 3 video 'lib:sunset': pixabay clip 384171
+built /home/runner/work/teamrbr-media/teamrbr-media/media/2027-01-07/reel.mp4
